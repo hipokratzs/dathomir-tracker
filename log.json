@@ -1,5 +1,35 @@
 [
  {
+  "time": "2026-11-29T02:28:23Z",
+  "changes": [
+   {
+    "unit": "SCARIFREBEL",
+    "player": "Ryanthos",
+    "from": null,
+    "to": 6
+   },
+   {
+    "unit": "RAVENSCLAW",
+    "player": "Ryanthos",
+    "from": null,
+    "to": 7,
+    "kind": "stars"
+   },
+   {
+    "unit": "KYLEKATARN",
+    "player": "Ryanthos",
+    "from": null,
+    "to": 6
+   },
+   {
+    "unit": "BISTAN",
+    "player": "Ryanthos",
+    "from": null,
+    "to": 6
+   }
+  ]
+ },
+ {
   "time": "2026-11-29T01:26:14Z",
   "changes": [
    {
