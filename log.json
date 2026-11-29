@@ -1,5 +1,29 @@
 [
  {
+  "time": "2026-11-29T00:14:13Z",
+  "changes": [
+   {
+    "unit": "SCARIFREBEL",
+    "player": "warden2025",
+    "from": null,
+    "to": 8
+   },
+   {
+    "unit": "YWINGREBEL",
+    "player": "warden2025",
+    "from": null,
+    "to": 7,
+    "kind": "stars"
+   },
+   {
+    "unit": "BISTAN",
+    "player": "warden2025",
+    "from": null,
+    "to": 8
+   }
+  ]
+ },
+ {
   "time": "2026-11-28T18:12:36Z",
   "changes": [
    {
