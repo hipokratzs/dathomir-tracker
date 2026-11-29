@@ -1,5 +1,23 @@
 [
  {
+  "time": "2026-11-29T01:26:14Z",
+  "changes": [
+   {
+    "unit": "RAVENSCLAW",
+    "player": "warden2025",
+    "from": null,
+    "to": 7,
+    "kind": "stars"
+   },
+   {
+    "unit": "KYLEKATARN",
+    "player": "warden2025",
+    "from": null,
+    "to": 6
+   }
+  ]
+ },
+ {
   "time": "2026-11-29T00:14:13Z",
   "changes": [
    {
