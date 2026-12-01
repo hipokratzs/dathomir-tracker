@@ -1,5 +1,17 @@
 [
  {
+  "time": "2026-12-01T01:04:01Z",
+  "changes": [
+   {
+    "unit": "CAPITALPROFUNDITY",
+    "player": "Guardiandevil34",
+    "from": 6,
+    "to": 7,
+    "kind": "stars"
+   }
+  ]
+ },
+ {
   "time": "2026-11-29T05:29:56Z",
   "changes": [
    {
