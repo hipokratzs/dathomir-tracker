@@ -1,5 +1,28 @@
 [
  {
+  "time": "2026-12-02T00:09:20Z",
+  "changes": [
+   {
+    "unit": "BT1",
+    "player": "Riah",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "unit": "JEDIMASTERKENOBI",
+    "player": "Lel En Co",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "unit": "SANASTARROS",
+    "player": "FeRRiZ",
+    "from": null,
+    "to": 6
+   }
+  ]
+ },
+ {
   "time": "2026-12-01T03:17:06Z",
   "changes": [
    {
