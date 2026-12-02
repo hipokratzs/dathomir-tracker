@@ -1,5 +1,28 @@
 [
  {
+  "time": "2026-12-02T23:32:08Z",
+  "changes": [
+   {
+    "unit": "HANSOLO",
+    "player": "Moe Lester",
+    "from": null,
+    "to": 6
+   },
+   {
+    "unit": "SANASTARROS",
+    "player": "FeRRiZ",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "unit": "HONDO",
+    "player": "CymStar",
+    "from": 7,
+    "to": 8
+   }
+  ]
+ },
+ {
   "time": "2026-12-02T15:41:30Z",
   "changes": [
    {
