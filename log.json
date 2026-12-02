@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-02T15:41:30Z",
+  "changes": [
+   {
+    "unit": "R2D2_LEGENDARY",
+    "player": "Toyotathon Enthusiast",
+    "from": 7,
+    "to": 8
+   }
+  ]
+ },
+ {
   "time": "2026-12-02T00:09:20Z",
   "changes": [
    {
