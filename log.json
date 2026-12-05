@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-05T23:32:32Z",
+  "changes": [
+   {
+    "unit": "CHEWBACCALEGENDARY",
+    "player": "Moe Lester",
+    "from": null,
+    "to": 6
+   }
+  ]
+ },
+ {
   "time": "2026-12-05T19:38:20Z",
   "changes": [
    {
