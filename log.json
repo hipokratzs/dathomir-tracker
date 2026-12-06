@@ -1,5 +1,17 @@
 [
  {
+  "time": "2026-12-06T15:15:54Z",
+  "changes": [
+   {
+    "unit": "OUTRIDER",
+    "player": "FeRRiZ",
+    "from": null,
+    "to": 6,
+    "kind": "stars"
+   }
+  ]
+ },
+ {
   "time": "2026-12-05T23:32:32Z",
   "changes": [
    {
