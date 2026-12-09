@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-09T18:27:02Z",
+  "changes": [
+   {
+    "unit": "R2D2_LEGENDARY",
+    "player": "Elias Lund",
+    "from": 7,
+    "to": 8
+   }
+  ]
+ },
+ {
   "time": "2026-12-09T17:03:05Z",
   "changes": [
    {
