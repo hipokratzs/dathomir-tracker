@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-11T14:47:03Z",
+  "changes": [
+   {
+    "unit": "COMMANDERAHSOKA",
+    "player": "Baserock",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "unit": "PADMEAMIDALA",
+    "player": "hamuta",
+    "from": 7,
+    "to": 8
+   }
+  ]
+ },
+ {
   "time": "2026-12-11T08:25:44Z",
   "changes": [
    {
