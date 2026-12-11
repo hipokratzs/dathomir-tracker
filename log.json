@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-11T22:44:54Z",
+  "changes": [
+   {
+    "unit": "GENERALKENOBI",
+    "player": "Toyotathon Enthusiast",
+    "from": 7,
+    "to": 8
+   },
+   {
+    "unit": "AAYLASECURA",
+    "player": "Toyotathon Enthusiast",
+    "from": null,
+    "to": 8
+   }
+  ]
+ },
+ {
   "time": "2026-12-11T14:47:03Z",
   "changes": [
    {
