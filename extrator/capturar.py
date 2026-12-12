@@ -84,6 +84,13 @@ def snap(outdir, metric, counter):
     if box["width"] < 100 or box["height"] < 100:
         print(f"  Janela pequena demais: {box}")
         return counter
+    work = wt.RECT()  # area do monitor sem a barra de tarefas
+    user32.SystemParametersInfoW(0x0030, 0, ctypes.byref(work), 0)
+    fullscreen = box["left"] == 0 and box["top"] == 0 and box["width"] == user32.GetSystemMetrics(0) \
+        and box["height"] == user32.GetSystemMetrics(1)
+    if not fullscreen and box["top"] + box["height"] > work.bottom or box["left"] + box["width"] > work.right:
+        print("  Aviso: parte da janela fica atras da barra de tarefas e sai cortada no print. "
+              "Diminua a janela do jogo ou use a barra de tarefas com ocultar automaticamente.")
     counter += 1
     stamp = datetime.datetime.now().strftime("%H%M%S")
     tag = "" if metric == "auto" else metric + "_"
