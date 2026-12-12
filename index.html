@@ -188,7 +188,7 @@ function render(){
   const all=planetsOf(cfg).map(p=>({p,units:build(cfg,data,p)}));
   document.getElementById("tabs").innerHTML=all.map(({p,units})=>{
     const m=units.reduce((a,u)=>a+u.missing,0);
-    return `<a href="#${esc(p.id)}"${p.id===planet.id?' aria-current="page"':""}>${esc(p.name)}<small>${m?m+" open":"done"}</small></a>`}).join("")+'<a href="participacao/">Participação<small>TB</small></a>';
+    return `<a href="#${esc(p.id)}"${p.id===planet.id?' aria-current="page"':""}>${esc(p.name)}<small>${m?m+" open":"done"}</small></a>`}).join("")+'<a href="participation/">Participation<small>TB</small></a>';
   const units=all.find(x=>x.p.id===planet.id).units;
   const count={};units.filter(u=>u.missing).forEach(u=>[...u.r7,...u.r6].forEach(p=>count[p]=(count[p]||0)+1));
   const ME=meName(data);

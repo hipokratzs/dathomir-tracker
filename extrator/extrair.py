@@ -7,8 +7,8 @@ Uso (na pasta do tracker):
   .venv\\Scripts\\python extrator\\extrair.py capturas\\2026-12-12_fase3 --tb 2026-12-10 --debug
 
 Gera:
-  data/participacao/AAAA-MM-DD_faseN.json   dados da fase (o que a aba Participacao mostra)
-  data/participacao/index.json              lista de fases (o site nao consegue listar a pasta)
+  data/participation/AAAA-MM-DD_faseN.json   dados da fase (o que a aba Participacao mostra)
+  data/participation/index.json              lista de fases (o site nao consegue listar a pasta)
   capturas/<pasta>/relatorio.md             o que revisar antes de publicar (nomes que nao bateram etc.)
   capturas/<pasta>/resumo.txt               quem fez deploy completo, parcial e zero (pronto para o Discord)
 
@@ -28,7 +28,7 @@ import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-OUT_DIR = os.path.join(ROOT, "data", "participacao")
+OUT_DIR = os.path.join(ROOT, "data", "participation")
 METRICS = ["gp_deployed", "gp_undeployed", "territory_points", "combat_missions", "waves", "special_missions"]
 LABEL = {"gp_deployed": "GP deployed", "gp_undeployed": "PG nao mobilizado", "waves": "ondas concluidas",
          "territory_points": "territory points",
@@ -486,9 +486,10 @@ def main():
     for r in doc["members"]:
         groups[r["status"]].append(r)
     fmt_pct = lambda r: f" ({r['pct']:.0f}%)" if r["pct"] is not None else ""
-    lines = [f"**{a.tb_nome} {tb_id}, fase {phase}: deploy por membro**", ""]
-    for st, icon, title in (("completo", "🟢", "Deploy completo"), ("parcial", "🟡", "Deploy parcial"),
-                            ("zero", "🔴", "Zero deploy"), ("sem_dado", "⚪", "Sem dado")):
+    # o resumo sai em ingles: e para o Discord da guilda
+    lines = [f"📊 **{a.tb_nome} TB (started {tb_id}), phase {phase}: deploy check**", ""]
+    for st, icon, title in (("completo", "🟢", "Full deploy"), ("parcial", "🟡", "Partial"),
+                            ("zero", "🔴", "Zero deploy"), ("sem_dado", "⚪", "No data")):
         rs = sorted(groups[st], key=lambda r: (r["pct"] or 0, r["name"].lower()))
         if rs:
             lines.append(f"{icon} {title} ({len(rs)}): " + ", ".join(r["name"] + (fmt_pct(r) if st == "parcial" else "") for r in rs))

@@ -80,9 +80,9 @@ Para um planeta novo: acrescente-o em `planets` e os personagens com `"planet": 
 
 Se o robô mostrar "Aviso: ninguem da guilda tem XYZ", confira o ID no `config.json`.
 
-## Aba Participação (deploy na TB)
+## Aba Participation (deploy na TB)
 
-**Página:** https://hipokratzs.github.io/dathomir-tracker/participacao/
+**Página:** https://hipokratzs.github.io/dathomir-tracker/participation/
 
 Mostra, por membro e por fase da TB, o GP deployed, o GP total, o % usado, territory points e missões, com status 🟢 completo / 🟡 parcial / 🔴 zero / ⚪ sem dado. Tem seletor de TB e fase, a visão "All phases" e o histórico acumulado (base para strikes).
 
@@ -101,7 +101,7 @@ Regra: o extrator só **captura e lê imagens**. Nunca envia clique, tecla ou fo
    Role a lista até o fim, com um pouco de sobreposição entre os prints. Repita para cada ranking (GP deployed, territory points, combat e special missions). Prints do celular podem ir na mesma pasta; se o nome do arquivo começar com `gp_`, `tp_`, `cm_` ou `sm_`, a métrica é essa.
 4. `.venv\Scripts\python extrator\extrair.py capturas\AAAA-MM-DD_fase3` (opções: `--tb AAAA-MM-DD` para a data de início da TB, `--debug` para ver o que o OCR leu).
 5. Revise `capturas/.../relatorio.md`: nomes corrigidos por aproximação, linhas sem membro, valores diferentes entre prints e quem não apareceu. Para corrigir, crie `capturas/.../correcoes.json` com `{"nome lido": "Nome do membro"}` e rode de novo. O `resumo.txt` sai pronto para o Discord.
-6. Publicar = commit e push de `data/participacao/`. A pasta `capturas/` não vai para o GitHub.
+6. Publicar = commit e push de `data/participation/`. A pasta `capturas/` não vai para o GitHub.
 
 O OCR é o **RapidOCR** (modelos do PaddleOCR rodando em ONNX): lê melhor que o Tesseract texto claro sobre fundo escuro e a fonte do jogo, não precisa de instalador no Windows e não puxa o PyTorch (2 GB) como o EasyOCR.
 
@@ -109,4 +109,4 @@ O GP total vem do `members.json`, que o robô grava a cada rodada (nome e GP de 
 
 ### Login no futuro
 
-A aba fica numa rota própria (`/participacao/`) e lê dados só de `/data/participacao/`; nada disso é copiado para o `index.html`. Para fechar com login (ex.: Cloudflare Access, com domínio próprio apontado para o GitHub Pages), basta proteger esses dois caminhos. Enquanto o site estiver só no github.io, os arquivos continuam públicos.
+A aba fica numa rota própria (`/participation/`) e lê dados só de `/data/participation/`; o endereço antigo `/participacao/` redireciona; nada disso é copiado para o `index.html`. Para fechar com login (ex.: Cloudflare Access, com domínio próprio apontado para o GitHub Pages), basta proteger esses dois caminhos. Enquanto o site estiver só no github.io, os arquivos continuam públicos.

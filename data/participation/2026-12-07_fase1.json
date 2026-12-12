@@ -3,11 +3,11 @@
  "tb_id": "2026-12-07",
  "phase": 1,
  "date": "2026-12-07",
- "generated": "2026-12-12T20:31:47Z",
+ "generated": "2026-12-12T20:41:22Z",
  "guild": "MYTHOSAURheadHUNTERS",
  "gp_source": {
   "from": "members.json (swgoh-comlink)",
-  "updated": "2026-12-12T18:52:16Z"
+  "updated": "2026-12-12T20:11:34Z"
  },
  "metrics": [
   "gp_deployed",
@@ -465,8 +465,8 @@
   },
   {
    "name": "Starkiller117",
-   "gp_total": 13752276,
-   "gp_deployed": 13743554,
+   "gp_total": 13752474,
+   "gp_deployed": 13743752,
    "gp_undeployed": 8722,
    "territory_points": 15743752,
    "combat_missions": 10,
