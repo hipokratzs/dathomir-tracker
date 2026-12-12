@@ -1,0 +1,7 @@
+rapidocr
+onnxruntime
+mss
+pywin32
+rapidfuzz
+pillow
+numpy

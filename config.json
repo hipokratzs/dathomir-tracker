@@ -412,5 +412,13 @@
    "phase": "Phase 4",
    "relic": 8
   }
- ]
+ ],
+ "participacao": {
+  "_ajuda": "Limites da aba Participacao, em % do GP total usado na fase. verde_min_pct ou mais = completo; de amarelo_min_pct ate abaixo do verde = parcial; 0 = zero. strike_status: quais status contam como strike no historico.",
+  "verde_min_pct": 90,
+  "amarelo_min_pct": 1,
+  "strike_status": [
+   "zero"
+  ]
+ }
 }

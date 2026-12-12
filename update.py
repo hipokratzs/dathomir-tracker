@@ -5,7 +5,7 @@ swgoh-comlink (github.com/swgoh-utils/swgoh-comlink), um servico que conversa co
 servidores do jogo. No GitHub Actions ele sobe sozinho como contêiner (ver update.yml).
 
 Uso:
-  python update.py              le o jogo, grava data.json, registra as mudancas em log.json e atualiza index.html
+  python update.py              le o jogo, grava data.json e members.json, registra as mudancas em log.json e atualiza index.html
   python update.py --dry-run    le o jogo e mostra as mudancas, sem gravar nada
   python update.py --seed-only  so copia config.json, data.json e log.json para dentro do index.html
 
@@ -84,9 +84,13 @@ def fetch(cfg):
     members = (guild.get("guild") or {}).get("member") or []
     if len(members) < 10:
         raise RuntimeError(f"A guilda voltou com {len(members)} membros; abortando para nao gravar dado ruim.")
+    roster = []
     for m in members:
         p = post("player", {"playerId": m["playerId"]})
         name = p.get("name") or m.get("playerName") or m["playerId"]
+        roster.append({"name": name, "gp": gp_of(m, p, "galacticPower", "STAT_GALACTIC_POWER_ACQUIRED_NAME"),
+                       "gp_char": gp_of(m, p, "characterGalacticPower", "STAT_CHARACTER_GALACTIC_POWER_ACQUIRED_NAME"),
+                       "gp_ship": gp_of(m, p, "shipGalacticPower", "STAT_SHIP_GALACTIC_POWER_ACQUIRED_NAME")})
         for unit in p.get("rosterUnit", []):
             uid = unit.get("definitionId", "").split(":")[0]
             if uid not in wanted:
@@ -109,12 +113,29 @@ def fetch(cfg):
         print(f"Aviso: ninguem da guilda tem {uid}. Confira se o ID no config.json esta certo.")
     for uid in out:
         out[uid].sort(key=lambda x: (-level(x), x["name"].lower()))
+    updated = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    roster.sort(key=lambda r: r["name"].lower())
+    members_doc = {"updated": updated, "source": "jogo (swgoh-comlink)", "members": roster}
     return {
-        "updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "updated": updated,
         "source": "jogo (swgoh-comlink)",
         "members": len(members),
         "units": out,
-    }
+    }, members_doc
+
+
+def gp_of(member, player, field, stat_key):
+    """GP do membro: vem na lista da guilda; se faltar, nas estatisticas do perfil do jogador."""
+    v = member.get(field)
+    if v in (None, "", 0, "0"):
+        for st in player.get("profileStat") or []:
+            if st.get("nameKey") == stat_key:
+                v = st.get("value")
+                break
+    try:
+        return int(v)
+    except (TypeError, ValueError):
+        return None
 
 
 def level(entry):
@@ -194,7 +215,7 @@ def main():
         print("index.html atualizado com config.json, data.json e log.json.")
         return
     old = load("data.json") if os.path.exists(path("data.json")) else None
-    new = fetch(cfg)
+    new, members_doc = fetch(cfg)
     lines, changes = diff(cfg, old, new) if old else (["Primeira leitura."], [])
     print("\n".join(lines) if lines else "Nenhuma mudanca.")
     if "--dry-run" in sys.argv:
@@ -205,6 +226,7 @@ def main():
         del log[LOG_MAX:]
         save("log.json", log)
     save("data.json", new)
+    save("members.json", members_doc)  # nomes e GP de cada membro (base da aba Participacao)
     embed_seeds(cfg, new, log)
 
 

@@ -1,0 +1,14 @@
+{
+ "_ajuda": "Palavras que identificam cada metrica no print (minusculas, sem acento). Se o jogo estiver em outro idioma ou a tela mudar, acrescente aqui. match_ok: nota minima (0-100) para aceitar um nome sem aviso; match_min: abaixo disso o nome vai para o relatorio como 'nao bateu'.",
+ "metric_keywords": {
+  "gp_deployed": ["galactic power deployed", "power deployed", "gp deployed", "deployed", "poder galactico", "mobilizado", "implantado"],
+  "territory_points": ["territory points", "territory point", "pontos de territorio"],
+  "combat_missions": ["combat missions", "combat mission", "missoes de combate", "missao de combate"],
+  "special_missions": ["special missions", "special mission", "missoes especiais", "missao especial"]
+ },
+ "file_tags": {"gp": "gp_deployed", "tp": "territory_points", "cm": "combat_missions", "sm": "special_missions"},
+ "match_ok": 88,
+ "match_min": 72,
+ "min_ocr_score": 0.5,
+ "members_url": "https://hipokratzs.github.io/dathomir-tracker/members.json"
+}

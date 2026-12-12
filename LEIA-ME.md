@@ -79,3 +79,34 @@ A lista de Lothal saiu do quadro de platoons do swgoh.gg (Rise of the Empire, Fa
 Para um planeta novo: acrescente-o em `planets` e os personagens com `"planet": "<id>"`. Na primeira leitura, o robô não registra personagens novos no histórico, então não aparecem dezenas de "mudanças" falsas.
 
 Se o robô mostrar "Aviso: ninguem da guilda tem XYZ", confira o ID no `config.json`.
+
+## Aba Participação (deploy na TB)
+
+**Página:** https://hipokratzs.github.io/dathomir-tracker/participacao/
+
+Mostra, por membro e por fase da TB, o GP deployed, o GP total, o % usado, territory points e missões, com status 🟢 completo / 🟡 parcial / 🔴 zero / ⚪ sem dado. Tem seletor de TB e fase, a visão "All phases" e o histórico acumulado (base para strikes).
+
+Os limites ficam no `config.json`, chave `participacao`: `verde_min_pct` (90), `amarelo_min_pct` (1) e `strike_status` (quais status contam como strike). A página recalcula o status com o valor atual, então mudar o limite vale também para fases antigas.
+
+### Como gerar uma fase
+
+Regra: o extrator só **captura e lê imagens**. Nunca envia clique, tecla ou foco para o jogo. Quem navega e rola a lista é você.
+
+1. Instalar uma vez (na pasta do tracker): `python -m venv .venv` e `.venv\Scripts\python -m pip install -r extrator\requirements.txt`
+2. No jogo, abra a TB → **Stats** → o ranking da fase.
+3. `.venv\Scripts\python extrator\capturar.py --fase 3` e, com o jogo aberto:
+   - **F9** salva um print só da janela do jogo em `capturas/AAAA-MM-DD_fase3/`;
+   - **F8** troca a etiqueta da métrica que vai no nome do arquivo (auto, gp, tp, cm, sm). Use quando a métrica não aparecer escrita na tela;
+   - **F10** encerra.
+   Role a lista até o fim, com um pouco de sobreposição entre os prints. Repita para cada ranking (GP deployed, territory points, combat e special missions). Prints do celular podem ir na mesma pasta; se o nome do arquivo começar com `gp_`, `tp_`, `cm_` ou `sm_`, a métrica é essa.
+4. `.venv\Scripts\python extrator\extrair.py capturas\AAAA-MM-DD_fase3` (opções: `--tb AAAA-MM-DD` para a data de início da TB, `--debug` para ver o que o OCR leu).
+5. Revise `capturas/.../relatorio.md`: nomes corrigidos por aproximação, linhas sem membro, valores diferentes entre prints e quem não apareceu. Para corrigir, crie `capturas/.../correcoes.json` com `{"nome lido": "Nome do membro"}` e rode de novo. O `resumo.txt` sai pronto para o Discord.
+6. Publicar = commit e push de `data/participacao/`. A pasta `capturas/` não vai para o GitHub.
+
+O OCR é o **RapidOCR** (modelos do PaddleOCR rodando em ONNX): lê melhor que o Tesseract texto claro sobre fundo escuro e a fonte do jogo, não precisa de instalador no Windows e não puxa o PyTorch (2 GB) como o EasyOCR.
+
+O GP total vem do `members.json`, que o robô grava a cada rodada (nome e GP de cada membro, lidos do jogo pelo comlink). O extrator guarda o GP do momento em cada fase, então o histórico não muda quando o GP cresce.
+
+### Login no futuro
+
+A aba fica numa rota própria (`/participacao/`) e lê dados só de `/data/participacao/`; nada disso é copiado para o `index.html`. Para fechar com login (ex.: Cloudflare Access, com domínio próprio apontado para o GitHub Pages), basta proteger esses dois caminhos. Enquanto o site estiver só no github.io, os arquivos continuam públicos.

@@ -1,3 +1,5 @@
 _original/
 __pycache__/
 *.pyc
+.venv/
+capturas/
