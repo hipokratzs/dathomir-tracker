@@ -102,15 +102,49 @@ def snap(outdir, metric, counter):
     return counter
 
 
+def continuous(outdir, counter, seconds):
+    """Modo continuo: fotografa sozinho cada tela nova que fica parada (lista rolada e assentada).
+    Continua so lendo a tela; quem rola a lista e voce (ou quem estiver no controle do PC)."""
+    import time
+    import numpy as np
+    hwnd, _ = find_game_window()
+    if not hwnd:
+        sys.exit("Janela do jogo nao encontrada.")
+    box = client_rect(hwnd)
+    small = lambda im: np.asarray(im)[::8, ::8, :3].astype(np.int16)
+    prev = last_saved = None
+    t_end = time.time() + seconds
+    with mss.mss() as sct:
+        while time.time() < t_end:
+            img = sct.grab(box)
+            cur = small(img)
+            stable = prev is not None and np.abs(cur - prev).mean() < 1.0
+            new = last_saved is None or np.abs(cur - last_saved).mean() > 4.0
+            if stable and new:
+                counter += 1
+                name = f"{counter:03d}_{datetime.datetime.now().strftime('%H%M%S')}.png"
+                mss.tools.to_png(img.rgb, img.size, output=os.path.join(outdir, name))
+                print(f"  [{counter:03d}] {name}", flush=True)
+                last_saved = cur
+            prev = cur
+            time.sleep(0.4)
+    print(f"Fim. {counter} print(s) em {outdir}")
+
+
 def main():
     ap = argparse.ArgumentParser(description="Captura prints da janela do SWGoH (so leitura).")
     ap.add_argument("--fase", type=int, required=True, help="numero da fase da TB (1 a 6)")
     ap.add_argument("--data", default=datetime.date.today().isoformat(), help="AAAA-MM-DD (padrao: hoje)")
+    ap.add_argument("--continuo", type=int, metavar="SEGUNDOS",
+                    help="sem tecla: salva sozinho cada tela nova parada, durante SEGUNDOS")
     a = ap.parse_args()
     datetime.date.fromisoformat(a.data)
     outdir = os.path.join(ROOT, "capturas", f"{a.data}_fase{a.fase}")
     os.makedirs(outdir, exist_ok=True)
     counter = len([f for f in os.listdir(outdir) if f.lower().endswith(".png")])
+    if a.continuo:
+        print(f"Pasta: {outdir}  (modo continuo, {a.continuo}s)", flush=True)
+        return continuous(outdir, counter, a.continuo)
 
     ids = {1: "F9", 2: "F8", 3: "F10"}
     for i, key in ids.items():

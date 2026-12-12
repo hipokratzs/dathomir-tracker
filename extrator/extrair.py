@@ -29,8 +29,9 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 OUT_DIR = os.path.join(ROOT, "data", "participacao")
-METRICS = ["gp_deployed", "territory_points", "combat_missions", "special_missions"]
-LABEL = {"gp_deployed": "GP deployed", "territory_points": "territory points",
+METRICS = ["gp_deployed", "gp_undeployed", "territory_points", "combat_missions", "waves", "special_missions"]
+LABEL = {"gp_deployed": "GP deployed", "gp_undeployed": "PG nao mobilizado", "waves": "ondas concluidas",
+         "territory_points": "territory points",
          "combat_missions": "combat missions", "special_missions": "special missions"}
 IMG_EXT = (".png", ".jpg", ".jpeg", ".webp", ".bmp")
 
@@ -191,8 +192,15 @@ class Matcher:
             return None, 0, "vazio"
         if k in self.corr:
             return self.corr[k], 100, "correcoes.json"
-        if k in self.keys:
-            return self.names[self.keys.index(k)], 100, "exato"
+        raw = text.strip()
+        if raw in self.names:
+            return raw, 100, "exato"
+        same = [n for n, kk in zip(self.names, self.keys) if kk == k]
+        if len(same) == 1:
+            return same[0], 100, "exato"
+        if len(same) > 1:  # ex.: "hellothere" e "Hello There" sao membros diferentes
+            best = max(same, key=lambda n: self.fuzz.ratio(raw.lower(), n.lower()))
+            return best, round(self.fuzz.ratio(raw.lower(), best.lower())), "aproximado"
         hit = self.process.extractOne(k, self.keys, scorer=self.fuzz.ratio)
         if hit and hit[1] >= self.min:
             return self.names[hit[2]], round(hit[1]), "aproximado"
@@ -271,6 +279,87 @@ def read_image(path, tag_metric, cfg_ex, matcher, debug_dir):
     return rows_out, detected
 
 
+# ---------- tela "Estatisticas da Batalha por Territorio" (um cartao por membro) ----------
+
+FRACTION = re.compile(r"(\d+)\s*/\s*(\d+)")
+
+
+def read_cards(path, cfg_ex, matcher, debug_dir):
+    """Le o layout real do jogo: cada membro e um cartao com Pontos de Territorio, PG nao mobilizado,
+    Missoes de Combate (x/y) e Ondas Concluidas (x/y). Devolve None se a tela nao for essa."""
+    boxes = ocr(path, cfg_ex["min_ocr_score"])
+    f = {id(b): fold(b.text) for b in boxes}
+    anchors = [b for b in boxes if "pontos de territ" in f[id(b)] and "fase" not in f[id(b)]
+               and not re.search(r"\d", b.text)]
+    if not anchors:
+        return None
+    total = next((parse_number(b.text.split(":")[-1]) for b in boxes if "total de pg" in f[id(b)] or
+                  "otal de pg" in f[id(b)]), None)
+    labels = ("pontos de territ", "nao mobilizado", "missoes de combate", "ondas conclu", "missoes especiais",
+              "acoes clandestinas")
+
+    def below(lab, want):
+        """valor logo abaixo de um rotulo, na mesma coluna"""
+        cands = [b for b in boxes if b is not lab and lab.y1 - 6 <= b.y0 <= lab.y1 + 2.5 * lab.h
+                 and b.x0 < lab.x1 and b.x1 > lab.x0 - 0.3 * (lab.x1 - lab.x0)]
+        for b in sorted(cands, key=lambda b: b.y0):
+            v = want(b.text)
+            if v is not None:
+                return v
+        return None
+
+    num = lambda t: (parse_number(t) or (None,))[0]
+    frac = lambda t: int(FRACTION.search(t).group(1)) if FRACTION.search(t) else None
+    rows_out, skipped = [], []
+    for A in anchors:
+        lw = A.x1 - A.x0
+        undep_lab = next((b for b in boxes if "nao mobilizado" in f[id(b)] and "total" not in f[id(b)]
+                          and abs(b.cy - A.cy) < A.h and b.x0 > A.x1), None)
+        names = [b for b in boxes if A.x0 - 3.6 * lw < b.x0 and b.x1 < A.x0 - 10
+                 and A.y0 - 1.5 * A.h <= b.y0 <= A.y1 + 0.3 * A.h
+                 and parse_number(b.text) is None and not any(l in f[id(b)] for l in labels)
+                 and re.search(r"[A-Za-z0-9]", b.text)]
+        if not names:
+            skipped.append(f"cartao sem nome perto de {A}")
+            continue
+        nb = min(names, key=lambda b: b.y0)
+        name, score, how = matcher.match(nb.text)
+        entry = {"ocr_name": nb.text, "name": name, "score": score, "how": how, "values": {}, "approx": []}
+        tp = below(A, num)
+        if tp is not None:
+            entry["values"]["territory_points"] = tp
+        if undep_lab is not None:
+            # o jogo as vezes mostra negativo (ex.: -1.506) quando o GP caiu depois do deploy: conta como 0
+            ud = below(undep_lab, lambda t: 0 if re.fullmatch(r"\s*[-−]\s*[\d.,]+\s*", t) else num(t))
+            if ud is not None:
+                entry["values"]["gp_undeployed"] = ud
+        lower = [b for b in boxes if A.y1 < b.y0 < A.y1 + 6 * A.h]
+        cm_lab = next((b for b in lower if "missoes de combate" in f[id(b)]), None)
+        wv_lab = next((b for b in lower if "ondas conclu" in f[id(b)]), None)
+        if cm_lab is not None:
+            v = below(cm_lab, frac)
+            if v is not None:
+                entry["values"]["combat_missions"] = v
+        if wv_lab is not None:
+            v = below(wv_lab, frac)
+            if v is not None:
+                entry["values"]["waves"] = v
+        if entry["values"]:
+            rows_out.append(entry)
+        else:
+            skipped.append(f"{nb.text}: cartao cortado, sem valores")
+    if debug_dir:
+        os.makedirs(debug_dir, exist_ok=True)
+        with open(os.path.join(debug_dir, os.path.basename(path) + ".txt"), "w", encoding="utf-8") as fh:
+            fh.write(f"layout: cartoes ({len(anchors)}) total PG nao mobilizado: {total}\n\n== caixas ==\n")
+            fh.writelines(f"{b}\n" for b in boxes)
+            fh.write("\n== cartoes ==\n")
+            fh.writelines(f"{json.dumps(r, ensure_ascii=False)}\n" for r in rows_out)
+            fh.write("\n== ignorados ==\n")
+            fh.writelines(f"{x}\n" for x in skipped)
+    return rows_out, "cartoes", (total[0] if total else None)
+
+
 # ---------- principal ----------
 
 def parse_folder(folder):
@@ -321,13 +410,19 @@ def main():
     tags = cfg_ex["file_tags"]
     seen = collections.defaultdict(lambda: collections.defaultdict(list))  # nome -> metrica -> [(valor, img)]
     info = {}  # nome -> como foi reconhecido
-    unmatched, per_image, rows_total, approx_seen = [], [], 0, {}
+    unmatched, per_image, rows_total, approx_seen, guild_undeployed = [], [], 0, {}, []
     for i, fn in enumerate(images, 1):
         tag = re.match(r"([a-z]+)_", fn.lower())
         tag_metric = tags.get(tag.group(1)) if tag else None
         print(f"[{i}/{len(images)}] {fn}", flush=True)
-        rows, detected = read_image(os.path.join(folder, fn), tag_metric, cfg_ex, matcher,
-                                    os.path.join(folder, "_debug") if a.debug else None)
+        dbg = os.path.join(folder, "_debug") if a.debug else None
+        res = read_cards(os.path.join(folder, fn), cfg_ex, matcher, dbg)
+        if res is not None:
+            rows, detected, tot = res
+            if tot:
+                guild_undeployed.append(tot)
+        else:
+            rows, detected = read_image(os.path.join(folder, fn), tag_metric, cfg_ex, matcher, dbg)
         per_image.append((fn, detected, len(rows)))
         for r in rows:
             rows_total += 1
@@ -343,6 +438,8 @@ def main():
                 info[r["name"]] = {"ocr_name": r["ocr_name"], "score": r["score"], "how": r["how"]}
 
     metrics_found = sorted({m for d in seen.values() for m in d}, key=METRICS.index)
+    if "gp_undeployed" in metrics_found and "gp_deployed" not in metrics_found:
+        metrics_found.insert(0, "gp_deployed")
     conflicts, dupes, out_members = [], 0, []
     for mem in members:
         n = mem["name"]
@@ -356,7 +453,12 @@ def main():
             dupes += len(obs) - 1
             if len(vals) > 1:
                 conflicts.append((n, m, obs))
-            row[m] = vals.most_common(1)[0][0] if len(vals) == 1 else max(vals)  # na duvida, o maior
+            top = vals.most_common()
+            # a leitura que mais se repete entre os prints vence; empate fica com o maior valor
+            row[m] = max(v for v, c in top if c == top[0][1])
+        if row["gp_deployed"] is None and row["gp_undeployed"] is not None and row["gp_total"]:
+            # a tela mostra o que SOBROU; o usado e o GP total (hoje) menos o que sobrou
+            row["gp_deployed"] = max(0, row["gp_total"] - row["gp_undeployed"])
         gd, gt = row["gp_deployed"], row["gp_total"]
         row["pct"] = round(100 * gd / gt, 1) if gd is not None and gt else (0.0 if gd == 0 else None)
         row["status"] = status(row["pct"], verde, amarelo) if "gp_deployed" in metrics_found else "sem_dado"
@@ -372,6 +474,7 @@ def main():
         "guild": load_json(os.path.join(ROOT, "config.json")).get("guild_name"),
         "gp_source": {"from": "members.json (swgoh-comlink)", "updated": members_updated},
         "metrics": metrics_found, "images": len(images),
+        "guild_gp_undeployed": collections.Counter(guild_undeployed).most_common(1)[0][0] if guild_undeployed else None,
         "members": sorted(out_members, key=lambda r: r["name"].lower()),
     }
     out_path = os.path.join(OUT_DIR, f"{date}_fase{phase}.json")

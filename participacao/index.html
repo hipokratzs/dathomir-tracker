@@ -110,7 +110,7 @@ tr:hover td{background:var(--bg)}
 
   <footer class="foot">
     <p class="note" id="legend"></p>
-    <p class="note">GP total is each member's Galactic Power (characters + ships) read from the game when the phase was extracted. Grey ⚪ = the member did not show up in the screenshots, so there is no data for that phase.</p>
+    <p class="note">GP left is the "PG não mobilizado" shown in the game's TB stats; GP deployed = GP total − GP left. GP total is each member's Galactic Power (characters + ships) read from the game when the phase was extracted, so a member who grew since then shows slightly more than they really deployed. Grey ⚪ = the member did not show up in the screenshots, so there is no data for that phase.</p>
   </footer>
 </div>
 
@@ -211,7 +211,8 @@ function renderPhase(p,filt){
     {k:"pct",l:"% used",f:m=>m.pctv==null?'<span class="muted">–</span>':`<span class="bar"><i><b class="f-${m.status}" style="width:${Math.min(100,m.pctv)}%"></b></i>${m.pctv.toFixed(0)}%</span>`},
     {k:"territory_points",l:"Territory pts",f:m=>num(m.territory_points)},
     {k:"combat_missions",l:"Combat",f:m=>num(m.combat_missions)},
-    {k:"special_missions",l:"Special",f:m=>num(m.special_missions)},
+    {k:"gp_undeployed",l:"GP left",f:m=>num(m.gp_undeployed)},
+    {k:"waves",l:"Waves",f:m=>num(m.waves)},
     {k:"status",l:"Status",cls:"st",f:m=>`<span title="${STATUS[m.status].label}">${STATUS[m.status].icon}</span>`}
   ];
   const order={completo:3,parcial:2,zero:1,sem_dado:0};
