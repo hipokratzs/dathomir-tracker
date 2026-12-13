@@ -1,5 +1,17 @@
 [
  {
+  "time": "2026-12-13T18:54:41Z",
+  "changes": [
+   {
+    "unit": "OUTRIDER",
+    "player": "Lel En Co",
+    "from": null,
+    "to": 6,
+    "kind": "stars"
+   }
+  ]
+ },
+ {
   "time": "2026-12-13T15:47:08Z",
   "changes": [
    {
