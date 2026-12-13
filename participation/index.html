@@ -118,6 +118,11 @@ ol.rank li span{color:var(--muted);font-variant-numeric:tabular-nums}
   <section class="summary" id="summary" aria-label="Summary"></section>
 
   <div data-v="report">
+    <section class="panel" aria-labelledby="res-h">
+      <div class="panel-head"><h2 id="res-h">Result</h2><span class="note" id="res-note"></span></div>
+      <div class="summary" id="res-stats"></div>
+      <p class="note" id="res-text"></p>
+    </section>
     <section class="panel" aria-labelledby="r-h">
       <div class="panel-head"><h2 id="r-h">Guild deploy per phase</h2><span class="note" id="r-note"></span></div>
       <div class="chart" id="r-chart"></div>
@@ -177,7 +182,8 @@ const DATA_DIR="../data/participation/";
 // "Needs attention": a partir de quantas fases zeradas cada nivel aparece, e media minima de % usado
 const ACTION={remove_zeros:3, warn_zeros:2, remind_zeros:1, remind_avg_pct:90};
 const VIEWS=["report","stars","watch","phase","matrix","history"];
-let VIEW="report";   // trocar aqui se a rota mudar
+let VIEW="report";
+let RESULTS=null;   // trocar aqui se a rota mudar
 const STATUS={
   completo:{icon:"🟢",label:"Full deploy"},
   parcial:{icon:"🟡",label:"Partial"},
@@ -214,6 +220,7 @@ function pctOf(m){return m.gp_deployed==null||!m.gp_total?null:100*m.gp_deployed
   try{idx=await getJSON(DATA_DIR+"index.json")}catch(e){
     document.getElementById("table").innerHTML='<tr><td class="empty">No phases recorded yet.</td></tr>';
     document.getElementById("discord-panel").hidden=true;return}
+  try{RESULTS=await getJSON(DATA_DIR+"results.json")}catch(e){RESULTS=null}
   PHASES=(await Promise.all(idx.phases.map(p=>getJSON(DATA_DIR+p.file).catch(()=>null)))).filter(Boolean);
   PHASES.forEach(p=>p.members.forEach(m=>{m.status=statusOf(m);m.pctv=pctOf(m)}));
   const upd=new Date(idx.updated);
@@ -282,7 +289,22 @@ function actionOf(h){
 const pctTxt=v=>v==null?"–":v.toFixed(0)+"%";
 const phList=a=>a.length?"phase"+(a.length>1?"s ":" ")+a.join(", "):"";
 
+function renderResult(ps){
+  const tb=ps[0];const box=document.getElementById("res-stats"),txt=document.getElementById("res-text");
+  if(!tb||!RESULTS){box.innerHTML="";txt.textContent="";return}
+  const r=(RESULTS.tbs||{})[tb.tb_id]||{},max=(RESULTS.max_stars||{})[tb.tb]||null;
+  const same=(RESULTS.history||[]).filter(h=>tb.tb==="ROTE"?/Rise of the Empire/.test(h.name):h.name===tb.tb).filter(h=>h.date<tb.tb_id);
+  const prev=same[0],best=same.reduce((a,h)=>Math.max(a,h.stars),0);
+  const stars=r.stars!=null?r.stars:null;
+  box.innerHTML=[[stars!=null?`${stars}${max?"/"+max:""}`:(r.stars_seen!=null?`${r.stars_seen}+`:"–"),stars!=null?"⭐ Final stars":"⭐ Stars (final pending)"],
+    [prev?prev.stars:"–",prev?`Previous ${tb.tb} (${prev.date})`:"Previous"],[best||"–",`Best ${tb.tb} on record`]]
+    .map(([v,l])=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`).join("");
+  document.getElementById("res-note").textContent=`${tb.tb} started ${tb.tb_id}`;
+  txt.textContent=(r.note||"")+(same.length?` Last ${tb.tb} results: ${same.slice(0,6).map(h=>h.stars).join(", ")}.`:"");
+}
+
 function renderReport(ps,agg){
+  renderResult(ps);
   const all=ps.flatMap(p=>p.members),s=stats(all);
   const perfect=agg.filter(h=>h.phases&&h.completo===h.phases&&h.phases===ps.length);
   const flagged=agg.filter(h=>actionOf(h)&&actionOf(h).lvl>=1);

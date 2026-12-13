@@ -1,0 +1,21 @@
+{
+ "_ajuda": "Resultado final de cada TB (estrelas). stars = null enquanto não confirmado. history vem do swgoh.gg (g/<guild>/tb-history).",
+ "max_stars": {"ROTE": 56},
+ "tbs": {
+  "2026-12-07": {"tb": "ROTE", "stars": null, "stars_seen": 27, "stars_seen_at": "2026-12-13T10:25:00Z",
+   "note": "27 stars at the start of phase 6 (Kessel 3★ max, Haven Medical Station 1★, Lothal 0★). Final count pending."}
+ },
+ "history": [
+  {"date": "2026-11-29", "name": "Geonosis: Republic Offensive", "stars": 25},
+  {"date": "2026-11-15", "name": "Rise of the Empire", "stars": 33},
+  {"date": "2026-11-01", "name": "Rise of the Empire", "stars": 31},
+  {"date": "2026-10-18", "name": "Geonosis: Separatist Might", "stars": 32},
+  {"date": "2026-10-04", "name": "Rise of the Empire", "stars": 30},
+  {"date": "2026-09-06", "name": "Hoth: Rebel Assault", "stars": 45},
+  {"date": "2026-08-23", "name": "Geonosis: Separatist Might", "stars": 33},
+  {"date": "2026-08-09", "name": "Rise of the Empire", "stars": 30},
+  {"date": "2026-07-26", "name": "Rise of the Empire", "stars": 30},
+  {"date": "2026-06-14", "name": "Rise of the Empire", "stars": 30},
+  {"date": "2026-05-17", "name": "Rise of the Empire", "stars": 30}
+ ]
+}
