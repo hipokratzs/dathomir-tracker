@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:16:30Z",
+ "updated": "2026-12-13T23:27:13Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -16,8 +16,8 @@
   },
   {
    "name": "Baserock",
-   "gp": 13090751,
-   "gp_char": 8338013,
+   "gp": 13090928,
+   "gp_char": 8338190,
    "gp_ship": 4752738
   },
   {
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13617720,
-   "gp_char": 8816849,
+   "gp": 13621655,
+   "gp_char": 8820784,
    "gp_ship": 4800871
   },
   {
@@ -52,9 +52,9 @@
   },
   {
    "name": "DarthIsaB",
-   "gp": 12631461,
-   "gp_char": 8098420,
-   "gp_ship": 4533041
+   "gp": 12690468,
+   "gp_char": 8148773,
+   "gp_ship": 4541695
   },
   {
    "name": "Darthsketti",
@@ -94,8 +94,8 @@
   },
   {
    "name": "hamuta",
-   "gp": 5518587,
-   "gp_char": 3483163,
+   "gp": 5522205,
+   "gp_char": 3486781,
    "gp_ship": 2035424
   },
   {
@@ -130,8 +130,8 @@
   },
   {
    "name": "ilmar",
-   "gp": 7641175,
-   "gp_char": 4747567,
+   "gp": 7644640,
+   "gp_char": 4751032,
    "gp_ship": 2893608
   },
   {
@@ -148,8 +148,8 @@
   },
   {
    "name": "Jodo Kast",
-   "gp": 13515662,
-   "gp_char": 8797356,
+   "gp": 13523712,
+   "gp_char": 8805406,
    "gp_ship": 4718306
   },
   {
@@ -190,9 +190,9 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9180145,
+   "gp": 9212575,
    "gp_char": 5831701,
-   "gp_ship": 3348444
+   "gp_ship": 3380874
   },
   {
    "name": "NoleySmokes",
@@ -202,9 +202,9 @@
   },
   {
    "name": "Protews",
-   "gp": 5767664,
-   "gp_char": 3944805,
-   "gp_ship": 1822859
+   "gp": 5773313,
+   "gp_char": 3946401,
+   "gp_ship": 1826912
   },
   {
    "name": "Riah",
@@ -244,8 +244,8 @@
   },
   {
    "name": "Toyotathon Enthusiast",
-   "gp": 7328064,
-   "gp_char": 4898810,
+   "gp": 7328274,
+   "gp_char": 4899020,
    "gp_ship": 2429254
   },
   {
