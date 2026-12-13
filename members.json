@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:30:13Z",
+ "updated": "2026-12-13T14:44:25Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -64,9 +64,9 @@
   },
   {
    "name": "Elias Lund",
-   "gp": 9066016,
-   "gp_char": 5785800,
-   "gp_ship": 3280216
+   "gp": 9070533,
+   "gp_char": 5785653,
+   "gp_ship": 3284880
   },
   {
    "name": "Fama",
@@ -142,8 +142,8 @@
   },
   {
    "name": "jediknith",
-   "gp": 5195757,
-   "gp_char": 3612602,
+   "gp": 5196744,
+   "gp_char": 3613589,
    "gp_ship": 1583155
   },
   {
