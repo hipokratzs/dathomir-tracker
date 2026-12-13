@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T18:54:41Z",
+ "updated": "2026-12-13T20:12:44Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
    "name": "50uLh4ck3r",
-   "gp": 11855658,
-   "gp_char": 7679921,
+   "gp": 11856257,
+   "gp_char": 7680520,
    "gp_ship": 4175737
   },
   {
@@ -118,15 +118,15 @@
   },
   {
    "name": "Hoptownlaw",
-   "gp": 9480926,
-   "gp_char": 5832347,
+   "gp": 9481988,
+   "gp_char": 5833409,
    "gp_ship": 3648579
   },
   {
    "name": "Hoyle2000",
-   "gp": 11647187,
-   "gp_char": 7545860,
-   "gp_ship": 4101327
+   "gp": 11653228,
+   "gp_char": 7550100,
+   "gp_ship": 4103128
   },
   {
    "name": "ilmar",
@@ -136,8 +136,8 @@
   },
   {
    "name": "Jaso Swift",
-   "gp": 12953639,
-   "gp_char": 8327750,
+   "gp": 12958928,
+   "gp_char": 8333039,
    "gp_ship": 4625889
   },
   {
@@ -166,8 +166,8 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12423191,
-   "gp_char": 8087339,
+   "gp": 12423627,
+   "gp_char": 8087775,
    "gp_ship": 4335852
   },
   {
