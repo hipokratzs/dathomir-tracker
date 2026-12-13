@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:10:39Z",
+ "updated": "2026-12-13T22:16:30Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -136,8 +136,8 @@
   },
   {
    "name": "Jaso Swift",
-   "gp": 12958928,
-   "gp_char": 8333039,
+   "gp": 12959052,
+   "gp_char": 8333163,
    "gp_ship": 4625889
   },
   {
@@ -160,8 +160,8 @@
   },
   {
    "name": "Lazrin Novai",
-   "gp": 12547113,
-   "gp_char": 7749040,
+   "gp": 12547129,
+   "gp_char": 7749056,
    "gp_ship": 4798073
   },
   {
@@ -190,8 +190,8 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9179083,
-   "gp_char": 5830639,
+   "gp": 9180145,
+   "gp_char": 5831701,
    "gp_ship": 3348444
   },
   {
@@ -226,9 +226,9 @@
   },
   {
    "name": "Starkiller117",
-   "gp": 13763573,
-   "gp_char": 8983082,
-   "gp_ship": 4780491
+   "gp": 13781491,
+   "gp_char": 8988503,
+   "gp_ship": 4792988
   },
   {
    "name": "Swyth",
@@ -262,8 +262,8 @@
   },
   {
    "name": "UncleSpike823",
-   "gp": 14813890,
-   "gp_char": 9805489,
+   "gp": 14814690,
+   "gp_char": 9806289,
    "gp_ship": 5008401
   },
   {
