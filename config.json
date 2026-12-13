@@ -397,6 +397,301 @@
    "name": "Hondo Ohnaka",
    "planet": "lothal",
    "target": 1
+  },
+  {
+   "id": "TIEINTERCEPTOR",
+   "name": "TIE/IN Interceptor Prototype",
+   "planet": "haven",
+   "target": 7,
+   "ship": true
+  },
+  {
+   "id": "STARKILLER",
+   "name": "Starkiller",
+   "planet": "haven",
+   "target": 6
+  },
+  {
+   "id": "SCYTHE",
+   "name": "Scythe",
+   "planet": "haven",
+   "target": 5,
+   "ship": true
+  },
+  {
+   "id": "LORDVADER",
+   "name": "Lord Vader",
+   "planet": "haven",
+   "target": 5
+  },
+  {
+   "id": "SUPREMELEADERKYLOREN",
+   "name": "Supreme Leader Kylo Ren",
+   "planet": "haven",
+   "target": 5
+  },
+  {
+   "id": "SITHPALPATINE",
+   "name": "Sith Eternal Emperor",
+   "planet": "haven",
+   "target": 4
+  },
+  {
+   "id": "CAPITALEXECUTOR",
+   "name": "Executor",
+   "planet": "haven",
+   "target": 4,
+   "ship": true
+  },
+  {
+   "id": "BOBAFETTSCION",
+   "name": "Boba Fett, Scion of Jango",
+   "planet": "haven",
+   "target": 4
+  },
+  {
+   "id": "MAULS7",
+   "name": "Maul",
+   "planet": "haven",
+   "target": 3
+  },
+  {
+   "id": "DARTHMALAK",
+   "name": "Darth Malak",
+   "planet": "haven",
+   "target": 3
+  },
+  {
+   "id": "SNOWTROOPER",
+   "name": "Snowtrooper",
+   "planet": "haven",
+   "target": 2
+  },
+  {
+   "id": "AURRA_SING",
+   "name": "Aurra Sing",
+   "planet": "haven",
+   "target": 2
+  },
+  {
+   "id": "DARTHMALGUS",
+   "name": "Darth Malgus",
+   "planet": "haven",
+   "target": 2
+  },
+  {
+   "id": "HYENABOMBER",
+   "name": "Hyena Bomber",
+   "planet": "haven",
+   "target": 2,
+   "ship": true
+  },
+  {
+   "id": "ASAJVENTRESS",
+   "name": "Asajj Ventress",
+   "planet": "haven",
+   "target": 2
+  },
+  {
+   "id": "EMPERORSSHUTTLE",
+   "name": "Emperor's Shuttle",
+   "planet": "haven",
+   "target": 2,
+   "ship": true
+  },
+  {
+   "id": "NIGHTSISTERSPIRIT",
+   "name": "Nightsister Spirit",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "RANGETROOPER",
+   "name": "Range Trooper",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "BASTILASHANDARK",
+   "name": "Bastila Shan (Fallen)",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "VADER",
+   "name": "Darth Vader",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "EMBO",
+   "name": "Embo",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "BT1",
+   "name": "BT-1",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "IDENVERSIOEMPIRE",
+   "name": "Iden Versio",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "CADBANE",
+   "name": "Cad Bane",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "FIRSTORDERTROOPER",
+   "name": "First Order Stormtrooper",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "NIGHTSISTERZOMBIE",
+   "name": "Nightsister Zombie",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "DENGAR",
+   "name": "Dengar",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "NIGHTSISTERINITIATE",
+   "name": "Nightsister Initiate",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "MAUL",
+   "name": "Darth Maul",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "TIESILENCER",
+   "name": "TIE Silencer",
+   "planet": "haven",
+   "target": 1,
+   "ship": true
+  },
+  {
+   "id": "DIRECTORKRENNIC",
+   "name": "Director Krennic",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "EIGHTHBROTHER",
+   "name": "Eighth Brother",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "IG88",
+   "name": "IG-88",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "HK47",
+   "name": "HK-47",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "NIGHTSISTERACOLYTE",
+   "name": "Nightsister Acolyte",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "WAMPA",
+   "name": "Wampa",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "KRRSANTAN",
+   "name": "Krrsantan",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "SAVAGEOPRESS",
+   "name": "Savage Opress",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "SEVENTHSISTER",
+   "name": "Seventh Sister",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "VEERS",
+   "name": "General Veers",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "SECONDSISTER",
+   "name": "Second Sister",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "MARAJADE",
+   "name": "Mara Jade, The Emperor's Hand",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "HONDO",
+   "name": "Hondo Ohnaka",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "TIEFIGHTERPILOT",
+   "name": "TIE Fighter Pilot",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "B2SUPERBATTLEDROID",
+   "name": "B2 Super Battle Droid",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "CAPITALMALEVOLENCE",
+   "name": "Malevolence",
+   "planet": "haven",
+   "target": 1,
+   "ship": true
+  },
+  {
+   "id": "FIRSTORDERTIEPILOT",
+   "name": "First Order TIE Pilot",
+   "planet": "haven",
+   "target": 1
+  },
+  {
+   "id": "DATHCHA",
+   "name": "Dathcha",
+   "planet": "haven",
+   "target": 1
   }
  ],
  "planets": [
@@ -409,6 +704,12 @@
   {
    "id": "lothal",
    "name": "Lothal",
+   "phase": "Phase 4",
+   "relic": 8
+  },
+  {
+   "id": "haven",
+   "name": "Haven Medical Station",
    "phase": "Phase 4",
    "relic": 8
   }
