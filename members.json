@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:44:25Z",
+ "updated": "2026-12-13T15:47:08Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -94,9 +94,9 @@
   },
   {
    "name": "hamuta",
-   "gp": 5514630,
-   "gp_char": 3480886,
-   "gp_ship": 2033744
+   "gp": 5518587,
+   "gp_char": 3483163,
+   "gp_ship": 2035424
   },
   {
    "name": "HaterOfSand",
@@ -202,8 +202,8 @@
   },
   {
    "name": "Protews",
-   "gp": 5767244,
-   "gp_char": 3944385,
+   "gp": 5767664,
+   "gp_char": 3944805,
    "gp_ship": 1822859
   },
   {
@@ -226,9 +226,9 @@
   },
   {
    "name": "Starkiller117",
-   "gp": 13752474,
-   "gp_char": 8979667,
-   "gp_ship": 4772807
+   "gp": 13763573,
+   "gp_char": 8983082,
+   "gp_ship": 4780491
   },
   {
    "name": "Swyth",
