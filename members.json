@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:02:33Z",
+ "updated": "2026-12-13T09:52:13Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13613391,
-   "gp_char": 8812520,
+   "gp": 13617720,
+   "gp_char": 8816849,
    "gp_ship": 4800871
   },
   {
@@ -76,8 +76,8 @@
   },
   {
    "name": "FeRRiZ",
-   "gp": 9892341,
-   "gp_char": 6333893,
+   "gp": 9895065,
+   "gp_char": 6336617,
    "gp_ship": 3558448
   },
   {
@@ -112,9 +112,9 @@
   },
   {
    "name": "hellothere",
-   "gp": 10738914,
+   "gp": 10743981,
    "gp_char": 6552735,
-   "gp_ship": 4186179
+   "gp_ship": 4191246
   },
   {
    "name": "Hoptownlaw",
@@ -130,9 +130,9 @@
   },
   {
    "name": "ilmar",
-   "gp": 7633148,
+   "gp": 7641175,
    "gp_char": 4747567,
-   "gp_ship": 2885581
+   "gp_ship": 2893608
   },
   {
    "name": "Jaso Swift",
