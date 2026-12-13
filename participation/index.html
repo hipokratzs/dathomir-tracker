@@ -69,6 +69,22 @@ tr:hover td{background:var(--bg)}
 .copy.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
 .msg{margin:0;padding:12px;border-radius:5px;background:var(--bg);border:1px solid var(--line);font-family:var(--body);font-size:14px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
 .empty{padding:20px 0}
+.views{display:flex;flex-wrap:wrap;gap:8px}
+.views button{font-family:var(--display);font-size:18px;font-weight:700;letter-spacing:.02em;color:var(--muted);padding:6px 14px;border:1px solid var(--line);border-radius:6px;background:var(--surface);cursor:pointer}
+.views button:hover{color:var(--fg)}
+.views button[aria-pressed="true"]{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
+.views button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+[data-v]{display:grid;gap:22px}
+.chart{display:grid;gap:8px}
+.chart .row{display:grid;grid-template-columns:90px 1fr 120px;gap:10px;align-items:center;font-size:14px}
+.chart .track{height:14px;border-radius:4px;background:var(--bg);border:1px solid var(--line);overflow:hidden}
+.chart .track b{display:block;height:100%;background:var(--ok)}
+.chart .track b.mid{background:var(--warn)} .chart .track b.low{background:var(--open)}
+.pill{font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;white-space:nowrap}
+.pill.red{background:var(--open-soft);color:var(--open)} .pill.amber{background:var(--warn-soft);color:var(--warn)} .pill.green{background:var(--ok-soft);color:var(--ok)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+ol.rank{margin:0;padding-left:22px;display:grid;gap:4px}
+ol.rank li span{color:var(--muted);font-variant-numeric:tabular-nums}
 .foot{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;display:grid;gap:6px}
 </style>
 </head>
@@ -85,28 +101,68 @@ tr:hover td{background:var(--bg)}
   <section class="panel" aria-label="Filters">
     <div class="controls">
       <label>Territory Battle<select id="f-tb"></select></label>
-      <label>Phase<select id="f-phase"></select></label>
+      <label id="l-phase">Phase<select id="f-phase"></select></label>
       <label>Member<input id="f-name" type="search" placeholder="Filter by name" autocomplete="off"></label>
     </div>
   </section>
 
+  <nav class="views" id="views" aria-label="Analyses">
+    <button type="button" data-view="report">TB report</button>
+    <button type="button" data-view="stars">Top performers</button>
+    <button type="button" data-view="watch">Needs attention</button>
+    <button type="button" data-view="phase">By phase</button>
+    <button type="button" data-view="matrix">All phases</button>
+    <button type="button" data-view="history">History</button>
+  </nav>
+
   <section class="summary" id="summary" aria-label="Summary"></section>
 
-  <section class="panel" aria-labelledby="t-h">
-    <div class="panel-head"><h2 id="t-h">Members</h2><span class="note" id="t-note"></span></div>
-    <div class="scroll"><table id="table"></table></div>
-  </section>
+  <div data-v="report">
+    <section class="panel" aria-labelledby="r-h">
+      <div class="panel-head"><h2 id="r-h">Guild deploy per phase</h2><span class="note" id="r-note"></span></div>
+      <div class="chart" id="r-chart"></div>
+      <p class="note" id="r-missing"></p>
+    </section>
+    <div class="grid2">
+      <section class="panel"><h2>Strengths</h2><ul id="r-good" class="note" style="font-size:14px;color:var(--fg);margin:0;padding-left:18px;display:grid;gap:6px"></ul></section>
+      <section class="panel"><h2>Weak points</h2><ul id="r-bad" class="note" style="font-size:14px;color:var(--fg);margin:0;padding-left:18px;display:grid;gap:6px"></ul></section>
+    </div>
+  </div>
 
-  <section class="panel" aria-labelledby="d-h" id="discord-panel">
-    <div class="panel-head"><h2 id="d-h">Discord summary</h2><button class="copy" data-copy="msg" type="button">Copy</button></div>
-    <pre class="msg" id="msg"></pre>
-  </section>
+  <div data-v="stars">
+    <div class="grid2">
+      <section class="panel"><h2>Most territory points</h2><ol class="rank" id="s-tp"></ol></section>
+      <section class="panel"><h2>Most combat missions</h2><ol class="rank" id="s-cm"></ol></section>
+    </div>
+    <section class="panel"><div class="panel-head"><h2>Perfect deploy</h2><span class="note" id="s-perfect-n"></span></div><p class="note">Full deploy in every phase on record.</p><p id="s-perfect" style="margin:0"></p></section>
+    <section class="panel"><div class="panel-head"><h2>Shout-out for Discord</h2><button class="copy" data-copy="s-msg" type="button">Copy</button></div><pre class="msg" id="s-msg"></pre></section>
+  </div>
 
-  <section class="panel" aria-labelledby="h-h">
-    <div class="panel-head"><h2 id="h-h">History</h2><span class="note" id="h-note"></span></div>
-    <p class="note">Every phase on record, all Territory Battles together. Strikes count the phases in a status listed under <code>strike_status</code> in config.json.</p>
-    <div class="scroll"><table id="history"></table></div>
-  </section>
+  <div data-v="watch">
+    <section class="panel"><div class="panel-head"><h2>Members who need a word</h2><span class="note" id="w-note"></span></div>
+      <p class="note" id="w-rules"></p>
+      <div class="scroll"><table id="w-table"></table></div></section>
+    <section class="panel"><div class="panel-head"><h2>Reminder for Discord</h2><button class="copy" data-copy="w-msg" type="button">Copy</button></div><pre class="msg" id="w-msg"></pre></section>
+  </div>
+
+  <div data-v="phase matrix">
+    <section class="panel" aria-labelledby="t-h">
+      <div class="panel-head"><h2 id="t-h">Members</h2><span class="note" id="t-note"></span></div>
+      <div class="scroll"><table id="table"></table></div>
+    </section>
+    <section class="panel" aria-labelledby="d-h" id="discord-panel">
+      <div class="panel-head"><h2 id="d-h">Discord summary</h2><button class="copy" data-copy="msg" type="button">Copy</button></div>
+      <pre class="msg" id="msg"></pre>
+    </section>
+  </div>
+
+  <div data-v="history">
+    <section class="panel" aria-labelledby="h-h">
+      <div class="panel-head"><h2 id="h-h">History</h2><span class="note" id="h-note"></span></div>
+      <p class="note">Every phase on record, all Territory Battles together. Strikes count the phases in a status listed under <code>strike_status</code> in config.json.</p>
+      <div class="scroll"><table id="history"></table></div>
+    </section>
+  </div>
 
   <footer class="foot">
     <p class="note" id="legend"></p>
@@ -117,7 +173,11 @@ tr:hover td{background:var(--bg)}
 <script>
 /* ---------- constantes fáceis de ajustar (o config.json, chave "participacao", tem prioridade) ---------- */
 const DEFAULT_LIMITS={verde_min_pct:90,amarelo_min_pct:1,strike_status:["zero"]};
-const DATA_DIR="../data/participation/";   // trocar aqui se a rota mudar
+const DATA_DIR="../data/participation/";
+// "Needs attention": a partir de quantas fases zeradas cada nivel aparece, e media minima de % usado
+const ACTION={remove_zeros:3, warn_zeros:2, remind_zeros:1, remind_avg_pct:90};
+const VIEWS=["report","stars","watch","phase","matrix","history"];
+let VIEW="report";   // trocar aqui se a rota mudar
 const STATUS={
   completo:{icon:"🟢",label:"Full deploy"},
   parcial:{icon:"🟡",label:"Partial"},
@@ -128,7 +188,7 @@ const STATUS={
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const nf=new Intl.NumberFormat();
 const num=v=>v==null?'<span class="muted">–</span>':nf.format(v);
-const short=v=>v==null?"–":v>=1e6?(v/1e6).toFixed(v>=1e7?1:2).replace(/\.?0+$/,"")+"M":v>=1e3?Math.round(v/1e3)+"K":String(v);
+const short=v=>v==null?"–":v>=1e9?(v/1e9).toFixed(2).replace(/\.?0+$/,"")+"B":v>=1e6?(v/1e6).toFixed(v>=1e7?1:2).replace(/\.?0+$/,"")+"M":v>=1e3?Math.round(v/1e3)+"K":String(v);
 async function getJSON(u){const r=await fetch(u,{cache:"no-store"});if(!r.ok)throw new Error(u+": "+r.status);return r.json()}
 
 let LIM=DEFAULT_LIMITS,PHASES=[],CFG=null,SORT={key:"pct",dir:1};
@@ -163,6 +223,8 @@ function pctOf(m){return m.gp_deployed==null||!m.gp_total?null:100*m.gp_deployed
   fTb.innerHTML=tbs.map(t=>{const p=PHASES.find(x=>x.tb_id===t);return `<option value="${esc(t)}">${esc(p.tb)} · started ${esc(t)}</option>`}).join("");
   const q=new URLSearchParams(location.hash.slice(1));
   if(q.get("tb")&&tbs.includes(q.get("tb")))fTb.value=q.get("tb");
+  if(VIEWS.includes(q.get("view")))VIEW=q.get("view");else if(q.get("fase")==="all")VIEW="matrix";else if(q.get("fase"))VIEW="phase";
+  document.querySelectorAll("#views button").forEach(b=>b.onclick=()=>{VIEW=b.dataset.view;render();});
   fillPhases(q.get("fase"));
   fTb.onchange=()=>{fillPhases();render()};
   document.getElementById("f-phase").onchange=render;
@@ -174,7 +236,7 @@ function fillPhases(want){
   const tb=document.getElementById("f-tb").value;
   const ps=PHASES.filter(p=>p.tb_id===tb).sort((a,b)=>a.phase-b.phase);
   const sel=document.getElementById("f-phase");
-  sel.innerHTML=ps.map(p=>`<option value="${p.phase}">Phase ${p.phase} · ${esc(p.date)}</option>`).join("")+(ps.length>1?'<option value="all">All phases</option>':"");
+  sel.innerHTML=ps.map(p=>`<option value="${p.phase}">Phase ${p.phase} · ${esc(p.date)}</option>`).join("");
   sel.value=want&&[...sel.options].some(o=>o.value===want)?want:(ps.length?String(ps[ps.length-1].phase):"");
 }
 
@@ -182,10 +244,104 @@ function fillPhases(want){
 function render(){
   const tb=document.getElementById("f-tb").value,ph=document.getElementById("f-phase").value;
   const filt=document.getElementById("f-name").value.trim().toLowerCase();
-  history.replaceState(null,"",`#tb=${encodeURIComponent(tb)}&fase=${encodeURIComponent(ph)}`);
+  history.replaceState(null,"",`#tb=${encodeURIComponent(tb)}&view=${VIEW}${VIEW==="phase"?"&fase="+encodeURIComponent(ph):""}`);
+  document.querySelectorAll("#views button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===VIEW)));
+  document.querySelectorAll("[data-v]").forEach(el=>el.hidden=!el.dataset.v.split(" ").includes(VIEW));
+  document.getElementById("l-phase").hidden=VIEW!=="phase";
+  document.getElementById("summary").hidden=VIEW==="history";
   const ps=PHASES.filter(p=>p.tb_id===tb).sort((a,b)=>a.phase-b.phase);
-  if(ph==="all")renderMatrix(ps,filt);else renderPhase(ps.find(p=>String(p.phase)===ph),filt);
-  renderHistory(filt);
+  if(VIEW==="phase")renderPhase(ps.find(p=>String(p.phase)===ph),filt);
+  else if(VIEW==="matrix")renderMatrix(ps,filt);
+  else if(VIEW==="history")renderHistory(filt);
+  else{const agg=aggregate(ps);
+    if(VIEW==="report")renderReport(ps,agg);
+    if(VIEW==="stars")renderStars(ps,agg,filt);
+    if(VIEW==="watch")renderWatch(ps,agg,filt);}
+}
+
+/* ---------- uma TB inteira, por membro ---------- */
+function aggregate(ps){
+  const by={};
+  ps.forEach(p=>p.members.forEach(m=>{
+    const h=by[m.name]=by[m.name]||{name:m.name,phases:0,completo:0,parcial:0,zero:0,sem_dado:0,pcts:[],tp:0,cm:0,waves:0,dep:0,zeroIn:[],partIn:[]};
+    h[m.status]++;if(m.status!=="sem_dado")h.phases++;
+    if(m.pctv!=null)h.pcts.push(Math.min(100,m.pctv));
+    h.tp+=m.territory_points||0;h.cm+=m.combat_missions||0;h.waves+=m.waves||0;h.dep+=m.gp_deployed||0;
+    if(m.status==="zero")h.zeroIn.push(p.phase);if(m.status==="parcial")h.partIn.push(p.phase);
+  }));
+  Object.values(by).forEach(h=>h.avg=h.pcts.length?h.pcts.reduce((a,b)=>a+b,0)/h.pcts.length:null);
+  return Object.values(by);
+}
+function actionOf(h){
+  if(h.zero>=ACTION.remove_zeros)return {lvl:3,cls:"red",label:"Talk / consider removal"};
+  if(h.zero>=ACTION.warn_zeros)return {lvl:2,cls:"red",label:"Final warning"};
+  if(h.zero>=ACTION.remind_zeros||(h.avg!=null&&h.avg<ACTION.remind_avg_pct))return {lvl:1,cls:"amber",label:"Reminder"};
+  if(h.cm===0&&h.phases)return {lvl:0.5,cls:"amber",label:"No combat missions"};
+  return null;
+}
+const pctTxt=v=>v==null?"–":v.toFixed(0)+"%";
+const phList=a=>a.length?"phase"+(a.length>1?"s ":" ")+a.join(", "):"";
+
+function renderReport(ps,agg){
+  const all=ps.flatMap(p=>p.members),s=stats(all);
+  const perfect=agg.filter(h=>h.phases&&h.completo===h.phases&&h.phases===ps.length);
+  const flagged=agg.filter(h=>actionOf(h)&&actionOf(h).lvl>=1);
+  summary([[ps.length,"Phases on record"],[s.tot?Math.round(100*s.dep/s.tot)+"%":"–","Guild GP deployed"],[short(agg.reduce((a,h)=>a+h.tp,0)),"Territory points"],
+           [perfect.length,"🟢 Perfect deploy"],[agg.filter(h=>h.zero).length,"🔴 Zeroed a phase"]]);
+  document.getElementById("r-note").textContent=`${ps[0]?.tb||""} started ${ps[0]?.tb_id||""}`;
+  document.getElementById("r-chart").innerHTML=ps.map(p=>{const t=stats(p.members),v=t.tot?100*t.dep/t.tot:0;
+    return `<div class="row"><span>Phase ${p.phase}</span><span class="track"><b class="${v>=85?"":v>=70?"mid":"low"}" style="width:${v}%"></b></span><span>${v.toFixed(0)}% · ${t.c.zero} 🔴</span></div>`}).join("");
+  const missing=[1,2,3,4,5,6].filter(n=>!ps.some(p=>p.phase===n));
+  document.getElementById("r-missing").textContent=missing.length?`Not captured: phase ${missing.join(", ")} (the in-game stats close when the TB ends).`:"";
+  const ranked=ps.map(p=>{const t=stats(p.members);return {p:p.phase,v:t.tot?100*t.dep/t.tot:0,z:t.c.zero}});
+  const best=ranked.slice().sort((a,b)=>b.v-a.v)[0],worst=ranked.slice().sort((a,b)=>a.v-b.v)[0];
+  const topTp=agg.slice().sort((a,b)=>b.tp-a.tp).slice(0,3);
+  const noCm=agg.filter(h=>h.phases&&h.cm===0);
+  const good=[`${perfect.length} of ${agg.length} members deployed fully in every phase.`,
+    best?`Best phase: phase ${best.p}, ${best.v.toFixed(0)}% of the guild's GP deployed.`:"",
+    topTp.length?`Top territory points: ${topTp.map(h=>`${esc(h.name)} (${short(h.tp)})`).join(", ")}.`:""];
+  const bad=[worst?`Weakest phase: phase ${worst.p}, ${worst.v.toFixed(0)}% deployed and ${worst.z} members at zero.`:"",
+    `${agg.filter(h=>h.zero).length} members zeroed at least one phase; ${agg.filter(h=>h.zero>=2).length} zeroed two or more.`,
+    `${flagged.length} members need a word (see Needs attention).`,
+    noCm.length?`${noCm.length} members did no combat mission at all: ${noCm.map(h=>esc(h.name)).join(", ")}.`:""];
+  document.getElementById("r-good").innerHTML=good.filter(Boolean).map(t=>`<li>${t}</li>`).join("");
+  document.getElementById("r-bad").innerHTML=bad.filter(Boolean).map(t=>`<li>${t}</li>`).join("");
+}
+
+function renderStars(ps,agg,filt){
+  const perfect=agg.filter(h=>h.phases===ps.length&&h.completo===ps.length).sort((a,b)=>b.tp-a.tp);
+  const tp=agg.slice().sort((a,b)=>b.tp-a.tp).slice(0,10),cm=agg.slice().sort((a,b)=>b.cm-a.cm||b.waves-a.waves).slice(0,10);
+  summary([[perfect.length,"🟢 Perfect deploy"],[tp[0]?esc(tp[0].name):"–","Most territory points"],[cm[0]?esc(cm[0].name):"–","Most combat missions"]]);
+  const medal=i=>["🥇","🥈","🥉"][i]||"";
+  document.getElementById("s-tp").innerHTML=tp.map((h,i)=>`<li>${medal(i)} ${esc(h.name)} <span>· ${short(h.tp)}</span></li>`).join("");
+  document.getElementById("s-cm").innerHTML=cm.map((h,i)=>`<li>${medal(i)} ${esc(h.name)} <span>· ${h.cm} missions, ${h.waves} waves</span></li>`).join("");
+  document.getElementById("s-perfect-n").textContent=`${perfect.length} members`;
+  document.getElementById("s-perfect").innerHTML=perfect.map(h=>esc(h.name)).join(", ")||'<span class="note">Nobody yet.</span>';
+  document.getElementById("s-msg").textContent=[
+    `🏆 **${ps[0]?.tb||""} TB wrap-up: thank you!**`,"",
+    tp.length?`🥇 Most territory points: ${tp.slice(0,3).map(h=>`${h.name} (${short(h.tp)})`).join(", ")}`:"",
+    cm.length?`⚔️ Most combat missions: ${cm.slice(0,3).map(h=>`${h.name} (${h.cm})`).join(", ")}`:"",
+    perfect.length?`🟢 Full deploy in every phase (${perfect.length}): ${perfect.map(h=>h.name).join(", ")}`:"",
+    "","Great work, everyone. This is the Way! 🙏"].filter((l,i,a)=>l!==""||a[i-1]!=="").join("\n").trim();
+}
+
+function renderWatch(ps,agg,filt){
+  const rows=agg.map(h=>({h,a:actionOf(h)})).filter(x=>x.a).filter(x=>!filt||x.h.name.toLowerCase().includes(filt))
+    .sort((a,b)=>b.a.lvl-a.a.lvl||b.h.zero-a.h.zero||(a.h.avg??0)-(b.h.avg??0));
+  const lv=n=>rows.filter(x=>x.a.lvl===n).length;
+  summary([[lv(3),"Talk / consider removal"],[lv(2),"Final warning"],[lv(1),"Reminder"],[lv(0.5),"No combat missions"]]);
+  document.getElementById("w-note").textContent=`${ps.length} phases`;
+  document.getElementById("w-rules").textContent=`Rules: ${ACTION.remove_zeros}+ zero phases = talk / consider removal · ${ACTION.warn_zeros} = final warning · ${ACTION.remind_zeros} zero or average under ${ACTION.remind_avg_pct}% = reminder. Edit ACTION at the top of this page's script to change them.`;
+  document.getElementById("w-table").innerHTML=`<thead><tr><th scope="col">Member</th><th scope="col">Action</th><th class="st" scope="col">🔴 Zero in</th><th class="st" scope="col">🟡 Partial in</th><th scope="col">Avg % used</th><th scope="col">Combat</th><th scope="col">Territory pts</th></tr></thead>
+  <tbody>${rows.map(({h,a})=>`<tr><td>${esc(h.name)}</td><td><span class="pill ${a.cls}">${a.label}</span></td><td class="st">${h.zeroIn.join(", ")||"–"}</td><td class="st">${h.partIn.join(", ")||"–"}</td><td>${pctTxt(h.avg)}</td><td>${h.cm}</td><td>${short(h.tp)}</td></tr>`).join("")||'<tr><td class="empty">Nobody. 🎉</td></tr>'}</tbody>`;
+  const list=n=>rows.filter(x=>x.a.lvl===n).map(x=>`${x.h.name} (${phList(x.h.zeroIn)||pctTxt(x.h.avg)})`);
+  document.getElementById("w-msg").textContent=[
+    `📋 **${ps[0]?.tb||""} TB: deploy follow-up**`,"",
+    list(3).length?`🔴 Zero deploy in ${ACTION.remove_zeros}+ phases: ${list(3).join(", ")}`:"",
+    list(2).length?`🟠 Zero deploy in 2 phases: ${list(2).join(", ")}`:"",
+    list(1).length?`🟡 Missed or partial deploy: ${list(1).join(", ")}`:"",
+    "","Deploying all your GP every phase is the easiest way to help the guild. If you can't play for a while, just let an officer know. 🙏"
+  ].filter((l,i,a)=>l!==""||a[i-1]!=="").join("\n").trim();
 }
 
 function stats(list){
