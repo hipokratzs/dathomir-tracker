@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:13:04Z",
+ "updated": "2026-12-14T14:02:41Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -58,8 +58,8 @@
   },
   {
    "name": "Darthsketti",
-   "gp": 14720712,
-   "gp_char": 9689062,
+   "gp": 14724279,
+   "gp_char": 9692629,
    "gp_ship": 5031650
   },
   {
@@ -124,9 +124,9 @@
   },
   {
    "name": "Hoyle2000",
-   "gp": 11653498,
-   "gp_char": 7550370,
-   "gp_ship": 4103128
+   "gp": 11654073,
+   "gp_char": 7550547,
+   "gp_ship": 4103526
   },
   {
    "name": "ilmar",
@@ -190,9 +190,9 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9215627,
-   "gp_char": 5834753,
-   "gp_ship": 3380874
+   "gp": 9218742,
+   "gp_char": 5837691,
+   "gp_ship": 3381051
   },
   {
    "name": "NoleySmokes",
@@ -226,8 +226,8 @@
   },
   {
    "name": "Starkiller117",
-   "gp": 13781491,
-   "gp_char": 8988503,
+   "gp": 13783486,
+   "gp_char": 8990498,
    "gp_ship": 4792988
   },
   {
