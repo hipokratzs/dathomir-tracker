@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:59:19Z",
+ "updated": "2026-12-14T17:29:40Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -130,9 +130,9 @@
   },
   {
    "name": "ilmar",
-   "gp": 7645991,
-   "gp_char": 4752383,
-   "gp_ship": 2893608
+   "gp": 7650870,
+   "gp_char": 4757535,
+   "gp_ship": 2893335
   },
   {
    "name": "Jaso Swift",
@@ -160,8 +160,8 @@
   },
   {
    "name": "Lazrin Novai",
-   "gp": 12560947,
-   "gp_char": 7762874,
+   "gp": 12560997,
+   "gp_char": 7762924,
    "gp_ship": 4798073
   },
   {
