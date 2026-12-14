@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:27:13Z",
+ "updated": "2026-12-14T00:22:56Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13621655,
-   "gp_char": 8820784,
-   "gp_ship": 4800871
+   "gp": 13625421,
+   "gp_char": 8823697,
+   "gp_ship": 4801724
   },
   {
    "name": "CymStar",
@@ -214,8 +214,8 @@
   },
   {
    "name": "Ryanthos",
-   "gp": 11620242,
-   "gp_char": 7649805,
+   "gp": 11622749,
+   "gp_char": 7652312,
    "gp_ship": 3970437
   },
   {
