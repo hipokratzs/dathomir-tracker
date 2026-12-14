@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:59:28Z",
+ "updated": "2026-12-14T10:21:03Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -178,9 +178,9 @@
   },
   {
    "name": "Moe Lester",
-   "gp": 7698832,
-   "gp_char": 5190132,
-   "gp_ship": 2508700
+   "gp": 7699638,
+   "gp_char": 5190380,
+   "gp_ship": 2509258
   },
   {
    "name": "MYTHOSAUR",
@@ -214,8 +214,8 @@
   },
   {
    "name": "Ryanthos",
-   "gp": 11636245,
-   "gp_char": 7657095,
+   "gp": 11646262,
+   "gp_char": 7667112,
    "gp_ship": 3979150
   },
   {
