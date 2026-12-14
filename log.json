@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-14T07:59:28Z",
+  "changes": [
+   {
+    "unit": "GENERALKENOBI",
+    "player": "Ryanthos",
+    "from": 8,
+    "to": 9
+   },
+   {
+    "unit": "REY",
+    "player": "Ryanthos",
+    "from": 7,
+    "to": 8
+   }
+  ]
+ },
+ {
   "time": "2026-12-14T05:57:52Z",
   "changes": [
    {

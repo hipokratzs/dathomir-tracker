@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T05:57:52Z",
+ "updated": "2026-12-14T07:59:28Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
    "name": "50uLh4ck3r",
-   "gp": 11856257,
-   "gp_char": 7680520,
+   "gp": 11856500,
+   "gp_char": 7680763,
    "gp_ship": 4175737
   },
   {
@@ -64,8 +64,8 @@
   },
   {
    "name": "Elias Lund",
-   "gp": 9073691,
-   "gp_char": 5788811,
+   "gp": 9073928,
+   "gp_char": 5789048,
    "gp_ship": 3284880
   },
   {
@@ -112,8 +112,8 @@
   },
   {
    "name": "hellothere",
-   "gp": 10751720,
-   "gp_char": 6552735,
+   "gp": 10751990,
+   "gp_char": 6553005,
    "gp_ship": 4198985
   },
   {
@@ -214,9 +214,9 @@
   },
   {
    "name": "Ryanthos",
-   "gp": 11622749,
-   "gp_char": 7652312,
-   "gp_ship": 3970437
+   "gp": 11636245,
+   "gp_char": 7657095,
+   "gp_ship": 3979150
   },
   {
    "name": "Sabum",
@@ -232,8 +232,8 @@
   },
   {
    "name": "Swyth",
-   "gp": 14363853,
-   "gp_char": 9498039,
+   "gp": 14368330,
+   "gp_char": 9502516,
    "gp_ship": 4865814
   },
   {
