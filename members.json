@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:08:06Z",
+ "updated": "2026-12-14T05:57:52Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -70,8 +70,8 @@
   },
   {
    "name": "Fama",
-   "gp": 11280004,
-   "gp_char": 6887869,
+   "gp": 11281190,
+   "gp_char": 6889055,
    "gp_ship": 4392135
   },
   {
@@ -112,9 +112,9 @@
   },
   {
    "name": "hellothere",
-   "gp": 10743981,
+   "gp": 10751720,
    "gp_char": 6552735,
-   "gp_ship": 4191246
+   "gp_ship": 4198985
   },
   {
    "name": "Hoptownlaw",
@@ -124,8 +124,8 @@
   },
   {
    "name": "Hoyle2000",
-   "gp": 11653228,
-   "gp_char": 7550100,
+   "gp": 11653498,
+   "gp_char": 7550370,
    "gp_ship": 4103128
   },
   {
@@ -142,8 +142,8 @@
   },
   {
    "name": "jediknith",
-   "gp": 5196744,
-   "gp_char": 3613589,
+   "gp": 5197152,
+   "gp_char": 3613997,
    "gp_ship": 1583155
   },
   {
@@ -160,8 +160,8 @@
   },
   {
    "name": "Lazrin Novai",
-   "gp": 12547129,
-   "gp_char": 7749056,
+   "gp": 12560947,
+   "gp_char": 7762874,
    "gp_ship": 4798073
   },
   {
@@ -178,8 +178,8 @@
   },
   {
    "name": "Moe Lester",
-   "gp": 7696783,
-   "gp_char": 5188083,
+   "gp": 7698832,
+   "gp_char": 5190132,
    "gp_ship": 2508700
   },
   {
@@ -208,9 +208,9 @@
   },
   {
    "name": "Riah",
-   "gp": 10677379,
+   "gp": 10682723,
    "gp_char": 6940969,
-   "gp_ship": 3736410
+   "gp_ship": 3741754
   },
   {
    "name": "Ryanthos",
@@ -244,9 +244,9 @@
   },
   {
    "name": "Toyotathon Enthusiast",
-   "gp": 7330852,
-   "gp_char": 4900743,
-   "gp_ship": 2430109
+   "gp": 7338116,
+   "gp_char": 4902261,
+   "gp_ship": 2435855
   },
   {
    "name": "Trash Panda",

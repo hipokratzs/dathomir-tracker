@@ -1,5 +1,23 @@
 [
  {
+  "time": "2026-12-14T05:57:52Z",
+  "changes": [
+   {
+    "unit": "GRANDMASTERLUKE",
+    "player": "Lazrin Novai",
+    "from": 9,
+    "to": 10
+   },
+   {
+    "unit": "TIEINTERCEPTOR",
+    "player": "hellothere",
+    "from": null,
+    "to": 6,
+    "kind": "stars"
+   }
+  ]
+ },
+ {
   "time": "2026-12-14T02:17:56Z",
   "changes": [
    {
