@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:22:56Z",
+ "updated": "2026-12-14T02:17:56Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -136,8 +136,8 @@
   },
   {
    "name": "Jaso Swift",
-   "gp": 12959052,
-   "gp_char": 8333163,
+   "gp": 12963985,
+   "gp_char": 8338096,
    "gp_ship": 4625889
   },
   {
@@ -166,8 +166,8 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12425525,
-   "gp_char": 8089673,
+   "gp": 12426512,
+   "gp_char": 8090660,
    "gp_ship": 4335852
   },
   {
@@ -190,8 +190,8 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9212575,
-   "gp_char": 5831701,
+   "gp": 9215582,
+   "gp_char": 5834708,
    "gp_ship": 3380874
   },
   {
@@ -220,8 +220,8 @@
   },
   {
    "name": "Sabum",
-   "gp": 13344055,
-   "gp_char": 8740053,
+   "gp": 13346548,
+   "gp_char": 8742546,
    "gp_ship": 4604002
   },
   {
