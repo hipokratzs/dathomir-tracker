@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:17:56Z",
+ "updated": "2026-12-14T04:08:06Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -82,9 +82,9 @@
   },
   {
    "name": "Grey Jedi29",
-   "gp": 13957559,
-   "gp_char": 8852418,
-   "gp_ship": 5105141
+   "gp": 13963374,
+   "gp_char": 8853936,
+   "gp_ship": 5109438
   },
   {
    "name": "Guardiandevil34",
@@ -172,8 +172,8 @@
   },
   {
    "name": "Medjo Juhin",
-   "gp": 15163366,
-   "gp_char": 10073669,
+   "gp": 15163598,
+   "gp_char": 10073901,
    "gp_ship": 5089697
   },
   {
@@ -190,8 +190,8 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9215582,
-   "gp_char": 5834708,
+   "gp": 9215627,
+   "gp_char": 5834753,
    "gp_ship": 3380874
   },
   {
@@ -244,9 +244,9 @@
   },
   {
    "name": "Toyotathon Enthusiast",
-   "gp": 7328274,
-   "gp_char": 4899020,
-   "gp_ship": 2429254
+   "gp": 7330852,
+   "gp_char": 4900743,
+   "gp_ship": 2430109
   },
   {
    "name": "Trash Panda",
