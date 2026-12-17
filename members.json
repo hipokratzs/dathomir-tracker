@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:00:17Z",
+ "updated": "2026-12-17T11:31:07Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -10,8 +10,8 @@
   },
   {
    "name": "Allnightgamer",
-   "gp": 10660018,
-   "gp_char": 6903000,
+   "gp": 10660075,
+   "gp_char": 6903057,
    "gp_ship": 3757018
   },
   {
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13634074,
-   "gp_char": 8832350,
+   "gp": 13634098,
+   "gp_char": 8832374,
    "gp_ship": 4801724
   },
   {
@@ -232,8 +232,8 @@
   },
   {
    "name": "Swyth",
-   "gp": 14372808,
-   "gp_char": 9506994,
+   "gp": 14389760,
+   "gp_char": 9523946,
    "gp_ship": 4865814
   },
   {
@@ -298,8 +298,8 @@
   },
   {
    "name": "Yan elriad",
-   "gp": 12984752,
-   "gp_char": 8330305,
+   "gp": 12987887,
+   "gp_char": 8333440,
    "gp_ship": 4654447
   }
  ]
