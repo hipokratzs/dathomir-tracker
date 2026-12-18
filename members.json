@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:24:50Z",
+ "updated": "2026-12-18T00:52:18Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13634120,
-   "gp_char": 8832396,
+   "gp": 13634204,
+   "gp_char": 8832480,
    "gp_ship": 4801724
   },
   {
@@ -226,8 +226,8 @@
   },
   {
    "name": "Starkiller117",
-   "gp": 13805482,
-   "gp_char": 9008377,
+   "gp": 13807477,
+   "gp_char": 9010372,
    "gp_ship": 4797105
   },
   {
@@ -250,8 +250,8 @@
   },
   {
    "name": "Trash Panda",
-   "gp": 13025526,
-   "gp_char": 8453938,
+   "gp": 13026033,
+   "gp_char": 8454445,
    "gp_ship": 4571588
   },
   {
