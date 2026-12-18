@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:03:46Z",
+ "updated": "2026-12-18T12:35:16Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -34,15 +34,15 @@
   },
   {
    "name": "Canchuck",
-   "gp": 8364699,
-   "gp_char": 5621348,
-   "gp_ship": 2743351
+   "gp": 8379080,
+   "gp_char": 5625773,
+   "gp_ship": 2753307
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13634204,
-   "gp_char": 8832480,
-   "gp_ship": 4801724
+   "gp": 13634928,
+   "gp_char": 8833171,
+   "gp_ship": 4801757
   },
   {
    "name": "CymStar",
@@ -52,8 +52,8 @@
   },
   {
    "name": "DarthIsaB",
-   "gp": 12945127,
-   "gp_char": 8300773,
+   "gp": 12947404,
+   "gp_char": 8303050,
    "gp_ship": 4644354
   },
   {
@@ -124,9 +124,9 @@
   },
   {
    "name": "Hoyle2000",
-   "gp": 11694099,
-   "gp_char": 7587994,
-   "gp_ship": 4106105
+   "gp": 11694592,
+   "gp_char": 7588204,
+   "gp_ship": 4106388
   },
   {
    "name": "ilmar",
@@ -142,9 +142,9 @@
   },
   {
    "name": "jediknith",
-   "gp": 5197645,
-   "gp_char": 3614089,
-   "gp_ship": 1583556
+   "gp": 5205220,
+   "gp_char": 3619930,
+   "gp_ship": 1585290
   },
   {
    "name": "Jodo Kast",
@@ -166,8 +166,8 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12536593,
-   "gp_char": 8186217,
+   "gp": 12536617,
+   "gp_char": 8186241,
    "gp_ship": 4350376
   },
   {
@@ -208,9 +208,9 @@
   },
   {
    "name": "Riah",
-   "gp": 10709568,
-   "gp_char": 6967666,
-   "gp_ship": 3741902
+   "gp": 10713019,
+   "gp_char": 6968728,
+   "gp_ship": 3744291
   },
   {
    "name": "Ryanthos",
@@ -232,8 +232,8 @@
   },
   {
    "name": "Swyth",
-   "gp": 14389760,
-   "gp_char": 9523946,
+   "gp": 14392720,
+   "gp_char": 9526906,
    "gp_ship": 4865814
   },
   {
