@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-19T19:26:44Z",
+  "changes": [
+   {
+    "unit": "SITHPALPATINE",
+    "player": "NewLothropLegends",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "unit": "DARTHMALAK",
+    "player": "Yan elriad",
+    "from": 8,
+    "to": 9
+   }
+  ]
+ },
+ {
   "time": "2026-12-19T11:15:30Z",
   "changes": [
    {
