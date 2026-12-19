@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T05:51:15Z",
+ "updated": "2026-12-19T11:15:30Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
    "name": "50uLh4ck3r",
-   "gp": 11876820,
-   "gp_char": 7695224,
+   "gp": 11877030,
+   "gp_char": 7695434,
    "gp_ship": 4181596
   },
   {
@@ -34,8 +34,8 @@
   },
   {
    "name": "Canchuck",
-   "gp": 8379080,
-   "gp_char": 5625773,
+   "gp": 8390008,
+   "gp_char": 5636701,
    "gp_ship": 2753307
   },
   {
@@ -64,20 +64,20 @@
   },
   {
    "name": "Elias Lund",
-   "gp": 9077476,
-   "gp_char": 5793815,
-   "gp_ship": 3283661
+   "gp": 9081887,
+   "gp_char": 5798003,
+   "gp_ship": 3283884
   },
   {
    "name": "Fama",
-   "gp": 11281190,
-   "gp_char": 6889055,
+   "gp": 11282330,
+   "gp_char": 6890195,
    "gp_ship": 4392135
   },
   {
    "name": "FeRRiZ",
-   "gp": 9922491,
-   "gp_char": 6364043,
+   "gp": 9925626,
+   "gp_char": 6367178,
    "gp_ship": 3558448
   },
   {
@@ -208,14 +208,14 @@
   },
   {
    "name": "Riah",
-   "gp": 10904674,
-   "gp_char": 7088939,
+   "gp": 10906192,
+   "gp_char": 7090457,
    "gp_ship": 3815735
   },
   {
    "name": "Ryanthos",
-   "gp": 11655871,
-   "gp_char": 7676721,
+   "gp": 11656108,
+   "gp_char": 7676958,
    "gp_ship": 3979150
   },
   {
