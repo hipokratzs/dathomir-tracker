@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:15:30Z",
+ "updated": "2026-12-19T15:55:33Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "name": "Allnightgamer",
-   "gp": 10660108,
-   "gp_char": 6903090,
-   "gp_ship": 3757018
+   "gp": 10671831,
+   "gp_char": 6910324,
+   "gp_ship": 3761507
   },
   {
    "name": "Baserock",
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13636091,
-   "gp_char": 8834334,
+   "gp": 13636301,
+   "gp_char": 8834544,
    "gp_ship": 4801757
   },
   {
@@ -136,8 +136,8 @@
   },
   {
    "name": "Jaso Swift",
-   "gp": 12972168,
-   "gp_char": 8346279,
+   "gp": 12973308,
+   "gp_char": 8347419,
    "gp_ship": 4625889
   },
   {
@@ -220,15 +220,15 @@
   },
   {
    "name": "Sabum",
-   "gp": 13379157,
-   "gp_char": 8775155,
+   "gp": 13381152,
+   "gp_char": 8777150,
    "gp_ship": 4604002
   },
   {
    "name": "Starkiller117",
-   "gp": 13808247,
-   "gp_char": 9010644,
-   "gp_ship": 4797603
+   "gp": 13809005,
+   "gp_char": 9010877,
+   "gp_ship": 4798128
   },
   {
    "name": "Swyth",
@@ -250,8 +250,8 @@
   },
   {
    "name": "Trash Panda",
-   "gp": 13026663,
-   "gp_char": 8455075,
+   "gp": 13036446,
+   "gp_char": 8464858,
    "gp_ship": 4571588
   },
   {
@@ -298,9 +298,9 @@
   },
   {
    "name": "Yan elriad",
-   "gp": 12992747,
-   "gp_char": 8338300,
-   "gp_ship": 4654447
+   "gp": 12993212,
+   "gp_char": 8338443,
+   "gp_ship": 4654769
   }
  ]
 }
