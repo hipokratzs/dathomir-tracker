@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:15:35Z",
+ "updated": "2026-12-20T06:24:19Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -82,8 +82,8 @@
   },
   {
    "name": "Grey Jedi29",
-   "gp": 13985181,
-   "gp_char": 8867222,
+   "gp": 13986168,
+   "gp_char": 8868209,
    "gp_ship": 5117959
   },
   {
@@ -166,8 +166,8 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12563477,
-   "gp_char": 8213101,
+   "gp": 12569102,
+   "gp_char": 8218726,
    "gp_ship": 4350376
   },
   {
@@ -178,8 +178,8 @@
   },
   {
    "name": "Moe Lester",
-   "gp": 7727616,
-   "gp_char": 5216384,
+   "gp": 7732629,
+   "gp_char": 5221397,
    "gp_ship": 2511232
   },
   {
@@ -190,9 +190,9 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9285931,
-   "gp_char": 5843743,
-   "gp_ship": 3442188
+   "gp": 9287913,
+   "gp_char": 5845548,
+   "gp_ship": 3442365
   },
   {
    "name": "NoleySmokes",
@@ -202,8 +202,8 @@
   },
   {
    "name": "Protews",
-   "gp": 5802206,
-   "gp_char": 3972497,
+   "gp": 5806451,
+   "gp_char": 3976742,
    "gp_ship": 1829709
   },
   {
@@ -250,8 +250,8 @@
   },
   {
    "name": "Trash Panda",
-   "gp": 13038441,
-   "gp_char": 8466853,
+   "gp": 13038861,
+   "gp_char": 8467273,
    "gp_ship": 4571588
   },
   {
@@ -292,14 +292,14 @@
   },
   {
    "name": "Xara",
-   "gp": 10382669,
-   "gp_char": 6623206,
+   "gp": 10383089,
+   "gp_char": 6623626,
    "gp_ship": 3759463
   },
   {
    "name": "Yan elriad",
-   "gp": 13001884,
-   "gp_char": 8342846,
+   "gp": 13003024,
+   "gp_char": 8343986,
    "gp_ship": 4659038
   }
  ]
