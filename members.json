@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:24:19Z",
+ "updated": "2026-12-20T12:43:58Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -34,15 +34,15 @@
   },
   {
    "name": "Canchuck",
-   "gp": 8390008,
-   "gp_char": 5636701,
+   "gp": 8391715,
+   "gp_char": 5638408,
    "gp_ship": 2753307
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13636557,
-   "gp_char": 8834800,
-   "gp_ship": 4801757
+   "gp": 13654982,
+   "gp_char": 8836196,
+   "gp_ship": 4818786
   },
   {
    "name": "CymStar",
@@ -58,15 +58,15 @@
   },
   {
    "name": "Darthsketti",
-   "gp": 14740305,
-   "gp_char": 9708655,
+   "gp": 14742300,
+   "gp_char": 9710650,
    "gp_ship": 5031650
   },
   {
    "name": "Elias Lund",
-   "gp": 9081887,
+   "gp": 9093286,
    "gp_char": 5798003,
-   "gp_ship": 3283884
+   "gp_ship": 3295283
   },
   {
    "name": "Fama",
@@ -112,9 +112,9 @@
   },
   {
    "name": "hellothere",
-   "gp": 10751990,
+   "gp": 10760923,
    "gp_char": 6553005,
-   "gp_ship": 4198985
+   "gp_ship": 4207918
   },
   {
    "name": "Hoptownlaw",
@@ -124,9 +124,9 @@
   },
   {
    "name": "Hoyle2000",
-   "gp": 11695235,
-   "gp_char": 7588402,
-   "gp_ship": 4106833
+   "gp": 11695879,
+   "gp_char": 7588600,
+   "gp_ship": 4107279
   },
   {
    "name": "ilmar",
@@ -166,8 +166,8 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12569102,
-   "gp_char": 8218726,
+   "gp": 12570379,
+   "gp_char": 8220003,
    "gp_ship": 4350376
   },
   {
@@ -178,8 +178,8 @@
   },
   {
    "name": "Moe Lester",
-   "gp": 7732629,
-   "gp_char": 5221397,
+   "gp": 7732626,
+   "gp_char": 5221394,
    "gp_ship": 2511232
   },
   {
@@ -208,8 +208,8 @@
   },
   {
    "name": "Riah",
-   "gp": 10906192,
-   "gp_char": 7090457,
+   "gp": 10908089,
+   "gp_char": 7092354,
    "gp_ship": 3815735
   },
   {
@@ -232,14 +232,14 @@
   },
   {
    "name": "Swyth",
-   "gp": 14392720,
-   "gp_char": 9526906,
-   "gp_ship": 4865814
+   "gp": 14418228,
+   "gp_char": 9540877,
+   "gp_ship": 4877351
   },
   {
    "name": "TheJobaFett",
-   "gp": 12078390,
-   "gp_char": 7639560,
+   "gp": 12078897,
+   "gp_char": 7640067,
    "gp_ship": 4438830
   },
   {
@@ -274,9 +274,9 @@
   },
   {
    "name": "Viktorion",
-   "gp": 12181269,
-   "gp_char": 7657215,
-   "gp_ship": 4524054
+   "gp": 12188431,
+   "gp_char": 7658229,
+   "gp_ship": 4530202
   },
   {
    "name": "warden2025",
@@ -298,8 +298,8 @@
   },
   {
    "name": "Yan elriad",
-   "gp": 13003024,
-   "gp_char": 8343986,
+   "gp": 13007312,
+   "gp_char": 8348274,
    "gp_ship": 4659038
   }
  ]

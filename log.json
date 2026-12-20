@@ -1,5 +1,29 @@
 [
  {
+  "time": "2026-12-20T12:43:58Z",
+  "changes": [
+   {
+    "unit": "YWINGREBEL",
+    "player": "Elias Lund",
+    "from": null,
+    "to": 6,
+    "kind": "stars"
+   },
+   {
+    "unit": "GRANDMASTERYODA",
+    "player": "Riah",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "unit": "HK47",
+    "player": "Yan elriad",
+    "from": null,
+    "to": 6
+   }
+  ]
+ },
+ {
   "time": "2026-12-20T01:15:35Z",
   "changes": [
    {
