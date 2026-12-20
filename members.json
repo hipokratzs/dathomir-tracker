@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T22:26:08Z",
+ "updated": "2026-12-20T01:15:35Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
    "name": "50uLh4ck3r",
-   "gp": 11877030,
-   "gp_char": 7695434,
+   "gp": 11878197,
+   "gp_char": 7696601,
    "gp_ship": 4181596
   },
   {
@@ -22,8 +22,8 @@
   },
   {
    "name": "Bem",
-   "gp": 14211176,
-   "gp_char": 9340392,
+   "gp": 14218996,
+   "gp_char": 9348212,
    "gp_ship": 4870784
   },
   {
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13636511,
-   "gp_char": 8834754,
+   "gp": 13636557,
+   "gp_char": 8834800,
    "gp_ship": 4801757
   },
   {
@@ -58,8 +58,8 @@
   },
   {
    "name": "Darthsketti",
-   "gp": 14738407,
-   "gp_char": 9706757,
+   "gp": 14740305,
+   "gp_char": 9708655,
    "gp_ship": 5031650
   },
   {
@@ -118,8 +118,8 @@
   },
   {
    "name": "Hoptownlaw",
-   "gp": 9488572,
-   "gp_char": 5836893,
+   "gp": 9498416,
+   "gp_char": 5846737,
    "gp_ship": 3651679
   },
   {
@@ -154,8 +154,8 @@
   },
   {
    "name": "last of the order",
-   "gp": 9466718,
-   "gp_char": 5848508,
+   "gp": 9466875,
+   "gp_char": 5848665,
    "gp_ship": 3618210
   },
   {
@@ -166,8 +166,8 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12545807,
-   "gp_char": 8195431,
+   "gp": 12563477,
+   "gp_char": 8213101,
    "gp_ship": 4350376
   },
   {
@@ -190,14 +190,14 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9282513,
-   "gp_char": 5841200,
-   "gp_ship": 3441313
+   "gp": 9285931,
+   "gp_char": 5843743,
+   "gp_ship": 3442188
   },
   {
    "name": "NoleySmokes",
-   "gp": 11881570,
-   "gp_char": 7779267,
+   "gp": 11890528,
+   "gp_char": 7788225,
    "gp_ship": 4102303
   },
   {
@@ -262,15 +262,15 @@
   },
   {
    "name": "UncleSpike823",
-   "gp": 14825764,
-   "gp_char": 9813066,
+   "gp": 14826826,
+   "gp_char": 9814128,
    "gp_ship": 5012698
   },
   {
    "name": "Veskasa Stargazer",
-   "gp": 8830268,
-   "gp_char": 5882129,
-   "gp_ship": 2948139
+   "gp": 8865607,
+   "gp_char": 5906710,
+   "gp_ship": 2958897
   },
   {
    "name": "Viktorion",
