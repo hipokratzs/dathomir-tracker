@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T12:43:58Z",
+ "updated": "2026-12-20T17:30:58Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
    "name": "50uLh4ck3r",
-   "gp": 11878197,
-   "gp_char": 7696601,
+   "gp": 11887071,
+   "gp_char": 7705475,
    "gp_ship": 4181596
   },
   {
@@ -22,8 +22,8 @@
   },
   {
    "name": "Bem",
-   "gp": 14218996,
-   "gp_char": 9348212,
+   "gp": 14219045,
+   "gp_char": 9348261,
    "gp_ship": 4870784
   },
   {
@@ -52,8 +52,8 @@
   },
   {
    "name": "DarthIsaB",
-   "gp": 12982112,
-   "gp_char": 8337758,
+   "gp": 12990361,
+   "gp_char": 8346007,
    "gp_ship": 4644354
   },
   {
@@ -76,8 +76,8 @@
   },
   {
    "name": "FeRRiZ",
-   "gp": 9925626,
-   "gp_char": 6367178,
+   "gp": 9937291,
+   "gp_char": 6378843,
    "gp_ship": 3558448
   },
   {
@@ -94,8 +94,8 @@
   },
   {
    "name": "hamuta",
-   "gp": 5588047,
-   "gp_char": 3545387,
+   "gp": 5613576,
+   "gp_char": 3570916,
    "gp_ship": 2042660
   },
   {
@@ -136,9 +136,9 @@
   },
   {
    "name": "Jaso Swift",
-   "gp": 12973308,
-   "gp_char": 8347419,
-   "gp_ship": 4625889
+   "gp": 12982853,
+   "gp_char": 8355083,
+   "gp_ship": 4627770
   },
   {
    "name": "jediknith",
@@ -148,8 +148,8 @@
   },
   {
    "name": "Jodo Kast",
-   "gp": 13542645,
-   "gp_char": 8824339,
+   "gp": 13555314,
+   "gp_char": 8837008,
    "gp_ship": 4718306
   },
   {
@@ -166,21 +166,21 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12570379,
-   "gp_char": 8220003,
+   "gp": 12580636,
+   "gp_char": 8230260,
    "gp_ship": 4350376
   },
   {
    "name": "Medjo Juhin",
-   "gp": 15172889,
-   "gp_char": 10083142,
-   "gp_ship": 5089747
+   "gp": 15183408,
+   "gp_char": 10086693,
+   "gp_ship": 5096715
   },
   {
    "name": "Moe Lester",
-   "gp": 7732626,
-   "gp_char": 5221394,
-   "gp_ship": 2511232
+   "gp": 7736525,
+   "gp_char": 5221472,
+   "gp_ship": 2515053
   },
   {
    "name": "MYTHOSAUR",
@@ -190,8 +190,8 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9287913,
-   "gp_char": 5845548,
+   "gp": 9288823,
+   "gp_char": 5846458,
    "gp_ship": 3442365
   },
   {
@@ -202,8 +202,8 @@
   },
   {
    "name": "Protews",
-   "gp": 5806451,
-   "gp_char": 3976742,
+   "gp": 5807711,
+   "gp_char": 3978002,
    "gp_ship": 1829709
   },
   {
@@ -220,8 +220,8 @@
   },
   {
    "name": "Sabum",
-   "gp": 13385430,
-   "gp_char": 8781428,
+   "gp": 13387425,
+   "gp_char": 8783423,
    "gp_ship": 4604002
   },
   {
@@ -244,8 +244,8 @@
   },
   {
    "name": "Toyotathon Enthusiast",
-   "gp": 7402568,
-   "gp_char": 4965183,
+   "gp": 7425836,
+   "gp_char": 4988451,
    "gp_ship": 2437385
   },
   {
