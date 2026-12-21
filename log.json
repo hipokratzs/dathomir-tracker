@@ -1,5 +1,53 @@
 [
  {
+  "time": "2026-12-21T10:37:54Z",
+  "changes": [
+   {
+    "unit": "HANSOLO",
+    "player": "Moe Lester",
+    "from": 6,
+    "to": 8
+   },
+   {
+    "unit": "DASHRENDAR",
+    "player": "Moe Lester",
+    "from": null,
+    "to": 8
+   },
+   {
+    "unit": "OUTRIDER",
+    "player": "Moe Lester",
+    "from": null,
+    "to": 7,
+    "kind": "stars"
+   },
+   {
+    "unit": "HONDO",
+    "player": "Ryanthos",
+    "from": 6,
+    "to": 9
+   },
+   {
+    "unit": "AURRA_SING",
+    "player": "Moe Lester",
+    "from": null,
+    "to": 8
+   },
+   {
+    "unit": "KRRSANTAN",
+    "player": "Moe Lester",
+    "from": null,
+    "to": 8
+   },
+   {
+    "unit": "HONDO",
+    "player": "Ryanthos",
+    "from": 6,
+    "to": 9
+   }
+  ]
+ },
+ {
   "time": "2026-12-20T23:52:35Z",
   "changes": [
    {
