@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:52:35Z",
+ "updated": "2026-12-21T03:14:43Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -124,9 +124,9 @@
   },
   {
    "name": "Hoyle2000",
-   "gp": 11695879,
-   "gp_char": 7588600,
-   "gp_ship": 4107279
+   "gp": 11706125,
+   "gp_char": 7591513,
+   "gp_ship": 4114612
   },
   {
    "name": "ilmar",
@@ -160,26 +160,26 @@
   },
   {
    "name": "Lazrin Novai",
-   "gp": 12581274,
-   "gp_char": 7783201,
-   "gp_ship": 4798073
+   "gp": 12583126,
+   "gp_char": 7784979,
+   "gp_ship": 4798147
   },
   {
    "name": "Lel En Co",
-   "gp": 12580636,
-   "gp_char": 8230260,
+   "gp": 12580702,
+   "gp_char": 8230326,
    "gp_ship": 4350376
   },
   {
    "name": "Medjo Juhin",
-   "gp": 15187767,
-   "gp_char": 10091052,
-   "gp_ship": 5096715
+   "gp": 15188001,
+   "gp_char": 10091175,
+   "gp_ship": 5096826
   },
   {
    "name": "Moe Lester",
-   "gp": 7736525,
-   "gp_char": 5221472,
+   "gp": 7738544,
+   "gp_char": 5223491,
    "gp_ship": 2515053
   },
   {
@@ -190,8 +190,8 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9288823,
-   "gp_char": 5846458,
+   "gp": 9291761,
+   "gp_char": 5849396,
    "gp_ship": 3442365
   },
   {
@@ -202,9 +202,9 @@
   },
   {
    "name": "Protews",
-   "gp": 5832845,
-   "gp_char": 4003136,
-   "gp_ship": 1829709
+   "gp": 5838646,
+   "gp_char": 4009549,
+   "gp_ship": 1829097
   },
   {
    "name": "Riah",
@@ -286,14 +286,14 @@
   },
   {
    "name": "Wckdaze",
-   "gp": 13701309,
-   "gp_char": 8878987,
+   "gp": 13714866,
+   "gp_char": 8892544,
    "gp_ship": 4822322
   },
   {
    "name": "Xara",
-   "gp": 10383089,
-   "gp_char": 6623626,
+   "gp": 10406808,
+   "gp_char": 6647345,
    "gp_ship": 3759463
   },
   {
