@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:57:24Z",
+ "updated": "2026-12-22T08:25:13Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -34,14 +34,14 @@
   },
   {
    "name": "Canchuck",
-   "gp": 8391715,
-   "gp_char": 5638408,
+   "gp": 8392222,
+   "gp_char": 5638915,
    "gp_ship": 2753307
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13671462,
-   "gp_char": 8852304,
+   "gp": 13671689,
+   "gp_char": 8852531,
    "gp_ship": 4819158
   },
   {
@@ -52,8 +52,8 @@
   },
   {
    "name": "DarthIsaB",
-   "gp": 13009855,
-   "gp_char": 8356070,
+   "gp": 13011373,
+   "gp_char": 8357588,
    "gp_ship": 4653785
   },
   {
@@ -148,9 +148,9 @@
   },
   {
    "name": "Jodo Kast",
-   "gp": 13557575,
-   "gp_char": 8839269,
-   "gp_ship": 4718306
+   "gp": 13573362,
+   "gp_char": 8847386,
+   "gp_ship": 4725976
   },
   {
    "name": "last of the order",
@@ -178,8 +178,8 @@
   },
   {
    "name": "Moe Lester",
-   "gp": 8026311,
-   "gp_char": 5434033,
+   "gp": 8042250,
+   "gp_char": 5449972,
    "gp_ship": 2592278
   },
   {
@@ -190,9 +190,9 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9291778,
-   "gp_char": 5849413,
-   "gp_ship": 3442365
+   "gp": 9293440,
+   "gp_char": 5850898,
+   "gp_ship": 3442542
   },
   {
    "name": "NoleySmokes",
@@ -202,8 +202,8 @@
   },
   {
    "name": "Protews",
-   "gp": 5849906,
-   "gp_char": 4020809,
+   "gp": 5851901,
+   "gp_char": 4022804,
    "gp_ship": 1829097
   },
   {
@@ -238,9 +238,9 @@
   },
   {
    "name": "TheJobaFett",
-   "gp": 12087651,
-   "gp_char": 7648821,
-   "gp_ship": 4438830
+   "gp": 12108342,
+   "gp_char": 7663873,
+   "gp_ship": 4444469
   },
   {
    "name": "Toyotathon Enthusiast",
@@ -274,8 +274,8 @@
   },
   {
    "name": "Viktorion",
-   "gp": 12203846,
-   "gp_char": 7672333,
+   "gp": 12207039,
+   "gp_char": 7675526,
    "gp_ship": 4531513
   },
   {
@@ -286,8 +286,8 @@
   },
   {
    "name": "Wckdaze",
-   "gp": 13715076,
-   "gp_char": 8892754,
+   "gp": 13715098,
+   "gp_char": 8892776,
    "gp_ship": 4822322
   },
   {
