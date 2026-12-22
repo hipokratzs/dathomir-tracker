@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:57:38Z",
+ "updated": "2026-12-22T01:57:24Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -40,21 +40,21 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13670745,
-   "gp_char": 8851587,
+   "gp": 13671462,
+   "gp_char": 8852304,
    "gp_ship": 4819158
   },
   {
    "name": "CymStar",
-   "gp": 13945853,
-   "gp_char": 9136193,
-   "gp_ship": 4809660
+   "gp": 13953737,
+   "gp_char": 9140505,
+   "gp_ship": 4813232
   },
   {
    "name": "DarthIsaB",
-   "gp": 12990384,
-   "gp_char": 8346030,
-   "gp_ship": 4644354
+   "gp": 13009855,
+   "gp_char": 8356070,
+   "gp_ship": 4653785
   },
   {
    "name": "Darthsketti",
@@ -94,8 +94,8 @@
   },
   {
    "name": "hamuta",
-   "gp": 5613576,
-   "gp_char": 3570916,
+   "gp": 5615109,
+   "gp_char": 3572449,
    "gp_ship": 2042660
   },
   {
@@ -130,9 +130,9 @@
   },
   {
    "name": "ilmar",
-   "gp": 7741510,
-   "gp_char": 4809265,
-   "gp_ship": 2932245
+   "gp": 7760635,
+   "gp_char": 4816726,
+   "gp_ship": 2943909
   },
   {
    "name": "Jaso Swift",
@@ -142,9 +142,9 @@
   },
   {
    "name": "jediknith",
-   "gp": 5205220,
-   "gp_char": 3619930,
-   "gp_ship": 1585290
+   "gp": 5258508,
+   "gp_char": 3644338,
+   "gp_ship": 1614170
   },
   {
    "name": "Jodo Kast",
@@ -166,9 +166,9 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12580735,
-   "gp_char": 8230359,
-   "gp_ship": 4350376
+   "gp": 12580986,
+   "gp_char": 8230442,
+   "gp_ship": 4350544
   },
   {
    "name": "Medjo Juhin",
@@ -178,9 +178,9 @@
   },
   {
    "name": "Moe Lester",
-   "gp": 8012303,
-   "gp_char": 5424952,
-   "gp_ship": 2587351
+   "gp": 8026311,
+   "gp_char": 5434033,
+   "gp_ship": 2592278
   },
   {
    "name": "MYTHOSAUR",
@@ -202,15 +202,15 @@
   },
   {
    "name": "Protews",
-   "gp": 5849811,
-   "gp_char": 4020714,
+   "gp": 5849906,
+   "gp_char": 4020809,
    "gp_ship": 1829097
   },
   {
    "name": "Riah",
-   "gp": 10922708,
-   "gp_char": 7106973,
-   "gp_ship": 3815735
+   "gp": 10932104,
+   "gp_char": 7116370,
+   "gp_ship": 3815734
   },
   {
    "name": "Ryanthos",
@@ -220,8 +220,8 @@
   },
   {
    "name": "Sabum",
-   "gp": 13387425,
-   "gp_char": 8783423,
+   "gp": 13389420,
+   "gp_char": 8785418,
    "gp_ship": 4604002
   },
   {
@@ -238,8 +238,8 @@
   },
   {
    "name": "TheJobaFett",
-   "gp": 12078897,
-   "gp_char": 7640067,
+   "gp": 12087651,
+   "gp_char": 7648821,
    "gp_ship": 4438830
   },
   {
@@ -256,14 +256,14 @@
   },
   {
    "name": "trod75",
-   "gp": 13435070,
-   "gp_char": 8847616,
+   "gp": 13437295,
+   "gp_char": 8849841,
    "gp_ship": 4587454
   },
   {
    "name": "UncleSpike823",
-   "gp": 14826826,
-   "gp_char": 9814128,
+   "gp": 14830816,
+   "gp_char": 9818118,
    "gp_ship": 5012698
   },
   {
@@ -286,8 +286,8 @@
   },
   {
    "name": "Wckdaze",
-   "gp": 13714866,
-   "gp_char": 8892544,
+   "gp": 13715076,
+   "gp_char": 8892754,
    "gp_ship": 4822322
   },
   {
