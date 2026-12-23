@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:50:40Z",
+ "updated": "2026-12-23T15:23:02Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13674738,
-   "gp_char": 8855544,
+   "gp": 13677328,
+   "gp_char": 8858134,
    "gp_ship": 4819194
   },
   {
@@ -64,9 +64,9 @@
   },
   {
    "name": "Elias Lund",
-   "gp": 9098780,
-   "gp_char": 5803025,
-   "gp_ship": 3295755
+   "gp": 9189696,
+   "gp_char": 5858156,
+   "gp_ship": 3331540
   },
   {
    "name": "Fama",
@@ -94,8 +94,8 @@
   },
   {
    "name": "hamuta",
-   "gp": 5652469,
-   "gp_char": 3606026,
+   "gp": 5653420,
+   "gp_char": 3606977,
    "gp_ship": 2046443
   },
   {
@@ -112,9 +112,9 @@
   },
   {
    "name": "hellothere",
-   "gp": 10809106,
-   "gp_char": 6570687,
-   "gp_ship": 4238419
+   "gp": 10867838,
+   "gp_char": 6609499,
+   "gp_ship": 4258339
   },
   {
    "name": "Hoptownlaw",
@@ -124,14 +124,14 @@
   },
   {
    "name": "Hoyle2000",
-   "gp": 11707282,
-   "gp_char": 7592670,
-   "gp_ship": 4114612
+   "gp": 11708952,
+   "gp_char": 7593300,
+   "gp_ship": 4115652
   },
   {
    "name": "ilmar",
-   "gp": 7778448,
-   "gp_char": 4834539,
+   "gp": 7779510,
+   "gp_char": 4835601,
    "gp_ship": 2943909
   },
   {
@@ -166,15 +166,15 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12596349,
-   "gp_char": 8246871,
-   "gp_ship": 4349478
+   "gp": 12584140,
+   "gp_char": 8242712,
+   "gp_ship": 4341428
   },
   {
    "name": "Medjo Juhin",
-   "gp": 15189168,
-   "gp_char": 10092342,
-   "gp_ship": 5096826
+   "gp": 15189491,
+   "gp_char": 10092516,
+   "gp_ship": 5096975
   },
   {
    "name": "Moe Lester",
@@ -202,9 +202,9 @@
   },
   {
    "name": "Protews",
-   "gp": 5867131,
-   "gp_char": 4034891,
-   "gp_ship": 1832240
+   "gp": 5878614,
+   "gp_char": 4033379,
+   "gp_ship": 1845235
   },
   {
    "name": "Riah",
@@ -214,8 +214,8 @@
   },
   {
    "name": "Ryanthos",
-   "gp": 11728591,
-   "gp_char": 7728789,
+   "gp": 11730874,
+   "gp_char": 7731072,
    "gp_ship": 3999802
   },
   {
@@ -226,8 +226,8 @@
   },
   {
    "name": "Starkiller117",
-   "gp": 13825697,
-   "gp_char": 9014354,
+   "gp": 13825758,
+   "gp_char": 9014415,
    "gp_ship": 4811343
   },
   {
@@ -250,8 +250,8 @@
   },
   {
    "name": "Trash Panda",
-   "gp": 13048086,
-   "gp_char": 8476498,
+   "gp": 13048296,
+   "gp_char": 8476708,
    "gp_ship": 4571588
   },
   {
@@ -292,15 +292,15 @@
   },
   {
    "name": "Xara",
-   "gp": 10406808,
-   "gp_char": 6647345,
+   "gp": 10417130,
+   "gp_char": 6657667,
    "gp_ship": 3759463
   },
   {
    "name": "Yan elriad",
-   "gp": 13038589,
-   "gp_char": 8368542,
-   "gp_ship": 4670047
+   "gp": 13041472,
+   "gp_char": 8370480,
+   "gp_ship": 4670992
   }
  ]
 }
