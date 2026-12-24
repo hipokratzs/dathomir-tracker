@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:22:59Z",
+ "updated": "2026-12-24T14:59:25Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -16,8 +16,8 @@
   },
   {
    "name": "Baserock",
-   "gp": 13148250,
-   "gp_char": 8389661,
+   "gp": 13156429,
+   "gp_char": 8397840,
    "gp_ship": 4758589
   },
   {
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13681450,
-   "gp_char": 8862256,
+   "gp": 13683536,
+   "gp_char": 8864342,
    "gp_ship": 4819194
   },
   {
@@ -64,9 +64,9 @@
   },
   {
    "name": "Elias Lund",
-   "gp": 9123680,
-   "gp_char": 5817491,
-   "gp_ship": 3306189
+   "gp": 9160124,
+   "gp_char": 5851642,
+   "gp_ship": 3308482
   },
   {
    "name": "Fama",
@@ -94,9 +94,9 @@
   },
   {
    "name": "hamuta",
-   "gp": 5661487,
-   "gp_char": 3611304,
-   "gp_ship": 2050183
+   "gp": 5702600,
+   "gp_char": 3653831,
+   "gp_ship": 2048769
   },
   {
    "name": "HaterOfSand",
@@ -118,8 +118,8 @@
   },
   {
    "name": "Hoptownlaw",
-   "gp": 9506268,
-   "gp_char": 5854589,
+   "gp": 9509123,
+   "gp_char": 5857444,
    "gp_ship": 3651679
   },
   {
@@ -166,8 +166,8 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12586568,
-   "gp_char": 8245140,
+   "gp": 12588974,
+   "gp_char": 8247546,
    "gp_ship": 4341428
   },
   {
@@ -178,8 +178,8 @@
   },
   {
    "name": "Moe Lester",
-   "gp": 8049966,
-   "gp_char": 5456848,
+   "gp": 8052216,
+   "gp_char": 5459098,
    "gp_ship": 2593118
   },
   {
@@ -196,14 +196,14 @@
   },
   {
    "name": "NoleySmokes",
-   "gp": 11901977,
-   "gp_char": 7797110,
+   "gp": 11918900,
+   "gp_char": 7814033,
    "gp_ship": 4104867
   },
   {
    "name": "Protews",
-   "gp": 5893517,
-   "gp_char": 4047996,
+   "gp": 5897543,
+   "gp_char": 4052022,
    "gp_ship": 1845521
   },
   {
@@ -226,9 +226,9 @@
   },
   {
    "name": "Starkiller117",
-   "gp": 13827815,
-   "gp_char": 9016472,
-   "gp_ship": 4811343
+   "gp": 13835121,
+   "gp_char": 9019509,
+   "gp_ship": 4815612
   },
   {
    "name": "Swyth",
@@ -298,9 +298,9 @@
   },
   {
    "name": "Yan elriad",
-   "gp": 13048700,
-   "gp_char": 8372704,
-   "gp_ship": 4675996
+   "gp": 13059716,
+   "gp_char": 8378306,
+   "gp_ship": 4681410
   }
  ]
 }
