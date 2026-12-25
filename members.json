@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T20:06:48Z",
+ "updated": "2026-12-25T23:56:31Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
    "name": "50uLh4ck3r",
-   "gp": 11902680,
-   "gp_char": 7718466,
+   "gp": 11902774,
+   "gp_char": 7718560,
    "gp_ship": 4184214
   },
   {
@@ -46,8 +46,8 @@
   },
   {
    "name": "CymStar",
-   "gp": 13983083,
-   "gp_char": 9164216,
+   "gp": 13983161,
+   "gp_char": 9164294,
    "gp_ship": 4818867
   },
   {
@@ -196,9 +196,9 @@
   },
   {
    "name": "NoleySmokes",
-   "gp": 11918900,
-   "gp_char": 7814033,
-   "gp_ship": 4104867
+   "gp": 11961835,
+   "gp_char": 7844034,
+   "gp_ship": 4117801
   },
   {
    "name": "Protews",
@@ -226,8 +226,8 @@
   },
   {
    "name": "Starkiller117",
-   "gp": 13844135,
-   "gp_char": 9028523,
+   "gp": 13846093,
+   "gp_char": 9030481,
    "gp_ship": 4815612
   },
   {
@@ -244,9 +244,9 @@
   },
   {
    "name": "Toyotathon Enthusiast",
-   "gp": 7485389,
-   "gp_char": 5045593,
-   "gp_ship": 2439796
+   "gp": 7481733,
+   "gp_char": 5044921,
+   "gp_ship": 2436812
   },
   {
    "name": "Trash Panda",
@@ -280,9 +280,9 @@
   },
   {
    "name": "warden2025",
-   "gp": 9152804,
-   "gp_char": 5751207,
-   "gp_ship": 3401597
+   "gp": 9227741,
+   "gp_char": 5826514,
+   "gp_ship": 3401227
   },
   {
    "name": "Wckdaze",
