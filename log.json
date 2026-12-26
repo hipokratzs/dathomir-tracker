@@ -1,5 +1,40 @@
 [
  {
+  "time": "2026-12-26T20:29:54Z",
+  "changes": [
+   {
+    "unit": "GENERALKENOBI",
+    "player": "Bertz",
+    "from": 8,
+    "to": 9
+   },
+   {
+    "unit": "SMUGGLERCHEWBACCA",
+    "player": "Bertz",
+    "from": null,
+    "to": 7
+   },
+   {
+    "unit": "REY",
+    "player": "Bertz",
+    "from": 7,
+    "to": 8
+   },
+   {
+    "unit": "HONDO",
+    "player": "Bertz",
+    "from": 7,
+    "to": 9
+   },
+   {
+    "unit": "HONDO",
+    "player": "Bertz",
+    "from": 7,
+    "to": 9
+   }
+  ]
+ },
+ {
   "time": "2026-12-26T16:45:27Z",
   "changes": [
    {
