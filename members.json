@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:56:25Z",
+ "updated": "2026-12-26T16:45:27Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13687863,
-   "gp_char": 8868669,
+   "gp": 13687924,
+   "gp_char": 8868730,
    "gp_ship": 4819194
   },
   {
@@ -58,14 +58,14 @@
   },
   {
    "name": "Darthsketti",
-   "gp": 14755547,
-   "gp_char": 9723897,
+   "gp": 14757065,
+   "gp_char": 9725415,
    "gp_ship": 5031650
   },
   {
    "name": "Elias Lund",
-   "gp": 9209471,
-   "gp_char": 5900422,
+   "gp": 9209327,
+   "gp_char": 5900278,
    "gp_ship": 3309049
   },
   {
@@ -76,8 +76,8 @@
   },
   {
    "name": "FeRRiZ",
-   "gp": 9979146,
-   "gp_char": 6416598,
+   "gp": 9980702,
+   "gp_char": 6418154,
    "gp_ship": 3562548
   },
   {
@@ -94,9 +94,9 @@
   },
   {
    "name": "hamuta",
-   "gp": 5718399,
-   "gp_char": 3665130,
-   "gp_ship": 2053269
+   "gp": 5730123,
+   "gp_char": 3672314,
+   "gp_ship": 2057809
   },
   {
    "name": "HaterOfSand",
@@ -166,14 +166,14 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12591042,
-   "gp_char": 8248658,
-   "gp_ship": 4342384
+   "gp": 12594705,
+   "gp_char": 8249798,
+   "gp_ship": 4344907
   },
   {
    "name": "Medjo Juhin",
-   "gp": 15194473,
-   "gp_char": 10097498,
+   "gp": 15194555,
+   "gp_char": 10097580,
    "gp_ship": 5096975
   },
   {
@@ -190,8 +190,8 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9324796,
-   "gp_char": 5871611,
+   "gp": 9325921,
+   "gp_char": 5872736,
    "gp_ship": 3453185
   },
   {
@@ -202,8 +202,8 @@
   },
   {
    "name": "Protews",
-   "gp": 5900045,
-   "gp_char": 4054524,
+   "gp": 5908072,
+   "gp_char": 4062551,
    "gp_ship": 1845521
   },
   {
@@ -220,8 +220,8 @@
   },
   {
    "name": "Sabum",
-   "gp": 13405159,
-   "gp_char": 8801157,
+   "gp": 13406221,
+   "gp_char": 8802219,
    "gp_ship": 4604002
   },
   {
@@ -274,9 +274,9 @@
   },
   {
    "name": "Viktorion",
-   "gp": 12220755,
-   "gp_char": 7689242,
-   "gp_ship": 4531513
+   "gp": 12227851,
+   "gp_char": 7694664,
+   "gp_ship": 4533187
   },
   {
    "name": "warden2025",
@@ -298,9 +298,9 @@
   },
   {
    "name": "Yan elriad",
-   "gp": 13065800,
-   "gp_char": 8381771,
-   "gp_ship": 4684029
+   "gp": 13070969,
+   "gp_char": 8383668,
+   "gp_ship": 4687301
   }
  ]
 }
