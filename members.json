@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:05:22Z",
+ "updated": "2026-12-26T10:56:25Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -10,8 +10,8 @@
   },
   {
    "name": "Allnightgamer",
-   "gp": 10739347,
-   "gp_char": 6947085,
+   "gp": 10739396,
+   "gp_char": 6947134,
    "gp_ship": 3792262
   },
   {
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13686345,
-   "gp_char": 8867151,
+   "gp": 13687863,
+   "gp_char": 8868669,
    "gp_ship": 4819194
   },
   {
@@ -112,9 +112,9 @@
   },
   {
    "name": "hellothere",
-   "gp": 10877509,
+   "gp": 10885210,
    "gp_char": 6609499,
-   "gp_ship": 4268010
+   "gp_ship": 4275711
   },
   {
    "name": "Hoptownlaw",
@@ -130,8 +130,8 @@
   },
   {
    "name": "ilmar",
-   "gp": 7781586,
-   "gp_char": 4837121,
+   "gp": 7785002,
+   "gp_char": 4840537,
    "gp_ship": 2944465
   },
   {
@@ -160,15 +160,15 @@
   },
   {
    "name": "Lazrin Novai",
-   "gp": 12586556,
-   "gp_char": 7788409,
-   "gp_ship": 4798147
+   "gp": 12599138,
+   "gp_char": 7796995,
+   "gp_ship": 4802143
   },
   {
    "name": "Lel En Co",
-   "gp": 12589024,
-   "gp_char": 8247596,
-   "gp_ship": 4341428
+   "gp": 12591042,
+   "gp_char": 8248658,
+   "gp_ship": 4342384
   },
   {
    "name": "Medjo Juhin",
@@ -190,8 +190,8 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9323278,
-   "gp_char": 5870093,
+   "gp": 9324796,
+   "gp_char": 5871611,
    "gp_ship": 3453185
   },
   {
@@ -244,8 +244,8 @@
   },
   {
    "name": "Toyotathon Enthusiast",
-   "gp": 7481733,
-   "gp_char": 5044921,
+   "gp": 7485225,
+   "gp_char": 5048413,
    "gp_ship": 2436812
   },
   {
@@ -274,8 +274,8 @@
   },
   {
    "name": "Viktorion",
-   "gp": 12219108,
-   "gp_char": 7687595,
+   "gp": 12220755,
+   "gp_char": 7689242,
    "gp_ship": 4531513
   },
   {
@@ -298,9 +298,9 @@
   },
   {
    "name": "Yan elriad",
-   "gp": 13059766,
-   "gp_char": 8378356,
-   "gp_ship": 4681410
+   "gp": 13065800,
+   "gp_char": 8381771,
+   "gp_ship": 4684029
   }
  ]
 }
