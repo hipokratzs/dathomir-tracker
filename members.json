@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:56:31Z",
+ "updated": "2026-12-26T04:05:22Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -52,8 +52,8 @@
   },
   {
    "name": "DarthIsaB",
-   "gp": 13045561,
-   "gp_char": 8391776,
+   "gp": 13063280,
+   "gp_char": 8409495,
    "gp_ship": 4653785
   },
   {
@@ -64,8 +64,8 @@
   },
   {
    "name": "Elias Lund",
-   "gp": 9207573,
-   "gp_char": 5898524,
+   "gp": 9209471,
+   "gp_char": 5900422,
    "gp_ship": 3309049
   },
   {
@@ -148,8 +148,8 @@
   },
   {
    "name": "Jodo Kast",
-   "gp": 13606815,
-   "gp_char": 8878443,
+   "gp": 13607025,
+   "gp_char": 8878653,
    "gp_ship": 4728372
   },
   {
@@ -166,8 +166,8 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12589007,
-   "gp_char": 8247579,
+   "gp": 12589024,
+   "gp_char": 8247596,
    "gp_ship": 4341428
   },
   {
@@ -178,8 +178,8 @@
   },
   {
    "name": "Moe Lester",
-   "gp": 8052216,
-   "gp_char": 5459098,
+   "gp": 8056968,
+   "gp_char": 5463850,
    "gp_ship": 2593118
   },
   {
@@ -196,20 +196,20 @@
   },
   {
    "name": "NoleySmokes",
-   "gp": 11961835,
-   "gp_char": 7844034,
-   "gp_ship": 4117801
+   "gp": 11967167,
+   "gp_char": 7846844,
+   "gp_ship": 4120323
   },
   {
    "name": "Protews",
-   "gp": 5899538,
-   "gp_char": 4054017,
+   "gp": 5900045,
+   "gp_char": 4054524,
    "gp_ship": 1845521
   },
   {
    "name": "Riah",
-   "gp": 10952177,
-   "gp_char": 7136056,
+   "gp": 10952375,
+   "gp_char": 7136254,
    "gp_ship": 3816121
   },
   {
@@ -238,9 +238,9 @@
   },
   {
    "name": "TheJobaFett",
-   "gp": 12121785,
-   "gp_char": 7677316,
-   "gp_ship": 4444469
+   "gp": 12131240,
+   "gp_char": 7684927,
+   "gp_ship": 4446313
   },
   {
    "name": "Toyotathon Enthusiast",
@@ -280,8 +280,8 @@
   },
   {
    "name": "warden2025",
-   "gp": 9227741,
-   "gp_char": 5826514,
+   "gp": 9226067,
+   "gp_char": 5824840,
    "gp_ship": 3401227
   },
   {
