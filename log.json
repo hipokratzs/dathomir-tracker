@@ -1,5 +1,28 @@
 [
  {
+  "time": "2026-12-27T10:43:26Z",
+  "changes": [
+   {
+    "unit": "COMMANDERAHSOKA",
+    "player": "Baserock",
+    "from": 7,
+    "to": 9
+   },
+   {
+    "unit": "JEDIMASTERKENOBI",
+    "player": "Riah",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "unit": "DIRECTORKRENNIC",
+    "player": "Swyth",
+    "from": null,
+    "to": 6
+   }
+  ]
+ },
+ {
   "time": "2026-12-26T20:29:54Z",
   "changes": [
    {
