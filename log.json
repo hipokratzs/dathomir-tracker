@@ -1,5 +1,194 @@
 [
  {
+  "time": "2026-12-27T21:26:40Z",
+  "changes": [
+   {
+    "unit": "GRANDMASTERLUKE",
+    "player": "Hello There",
+    "from": 7,
+    "to": null
+   },
+   {
+    "unit": "COMMANDERAHSOKA",
+    "player": "Hello There",
+    "from": 7,
+    "to": null
+   },
+   {
+    "unit": "RAZORCREST",
+    "player": "Hello There",
+    "from": 7,
+    "to": null,
+    "kind": "stars"
+   },
+   {
+    "unit": "GENERALKENOBI",
+    "player": "Hello There",
+    "from": 8,
+    "to": null
+   },
+   {
+    "unit": "JEDIKNIGHTREVAN",
+    "player": "Hello There",
+    "from": 7,
+    "to": null
+   },
+   {
+    "unit": "HANSOLO",
+    "player": "Hello There",
+    "from": 6,
+    "to": null
+   },
+   {
+    "unit": "XANADUBLOOD",
+    "player": "Hello There",
+    "from": 7,
+    "to": null,
+    "kind": "stars"
+   },
+   {
+    "unit": "CHEWBACCALEGENDARY",
+    "player": "Hello There",
+    "from": 6,
+    "to": null
+   },
+   {
+    "unit": "JEDIMASTERKENOBI",
+    "player": "Hello There",
+    "from": 8,
+    "to": null
+   },
+   {
+    "unit": "PADMEAMIDALA",
+    "player": "Hello There",
+    "from": 8,
+    "to": null
+   },
+   {
+    "unit": "YWINGREBEL",
+    "player": "Hello There",
+    "from": 7,
+    "to": null,
+    "kind": "stars"
+   },
+   {
+    "unit": "BB8",
+    "player": "Hello There",
+    "from": 7,
+    "to": null
+   },
+   {
+    "unit": "R2D2_LEGENDARY",
+    "player": "Hello There",
+    "from": 8,
+    "to": null
+   },
+   {
+    "unit": "REY",
+    "player": "Hello There",
+    "from": 7,
+    "to": null
+   },
+   {
+    "unit": "EBONHAWK",
+    "player": "Hello There",
+    "from": 7,
+    "to": null,
+    "kind": "stars"
+   },
+   {
+    "unit": "GHOST",
+    "player": "Hello There",
+    "from": 7,
+    "to": null,
+    "kind": "stars"
+   },
+   {
+    "unit": "REYJEDITRAINING",
+    "player": "Hello There",
+    "from": 7,
+    "to": null
+   },
+   {
+    "unit": "GRANDMASTERYODA",
+    "player": "Hello There",
+    "from": 8,
+    "to": null
+   },
+   {
+    "unit": "MILLENNIUMFALCON",
+    "player": "Hello There",
+    "from": 7,
+    "to": null,
+    "kind": "stars"
+   },
+   {
+    "unit": "BLADEOFDORIN",
+    "player": "Hello There",
+    "from": 7,
+    "to": null,
+    "kind": "stars"
+   },
+   {
+    "unit": "XWINGRED2",
+    "player": "Hello There",
+    "from": 7,
+    "to": null,
+    "kind": "stars"
+   },
+   {
+    "unit": "LORDVADER",
+    "player": "Hello There",
+    "from": 7,
+    "to": null
+   },
+   {
+    "unit": "SUPREMELEADERKYLOREN",
+    "player": "Hello There",
+    "from": 7,
+    "to": null
+   },
+   {
+    "unit": "DARTHMALAK",
+    "player": "Hello There",
+    "from": 7,
+    "to": null
+   },
+   {
+    "unit": "VADER",
+    "player": "Hello There",
+    "from": 7,
+    "to": null
+   },
+   {
+    "unit": "MAUL",
+    "player": "Yan elriad",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "unit": "TIESILENCER",
+    "player": "Hello There",
+    "from": 7,
+    "to": null,
+    "kind": "stars"
+   },
+   {
+    "unit": "KRRSANTAN",
+    "player": "Hello There",
+    "from": 6,
+    "to": null
+   },
+   {
+    "unit": "CAPITALMALEVOLENCE",
+    "player": "Hello There",
+    "from": 7,
+    "to": null,
+    "kind": "stars"
+   }
+  ]
+ },
+ {
   "time": "2026-12-27T17:07:52Z",
   "changes": [
    {
