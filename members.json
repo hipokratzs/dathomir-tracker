@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T01:27:54Z",
+ "updated": "2026-12-28T08:35:10Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
    "name": "50uLh4ck3r",
-   "gp": 11904212,
-   "gp_char": 7719052,
+   "gp": 11904262,
+   "gp_char": 7719102,
    "gp_ship": 4185160
   },
   {
@@ -46,8 +46,8 @@
   },
   {
    "name": "CymStar",
-   "gp": 13984001,
-   "gp_char": 9165134,
+   "gp": 13984421,
+   "gp_char": 9165554,
    "gp_ship": 4818867
   },
   {
@@ -70,8 +70,8 @@
   },
   {
    "name": "Fama",
-   "gp": 11303624,
-   "gp_char": 6911489,
+   "gp": 11303896,
+   "gp_char": 6911761,
    "gp_ship": 4392135
   },
   {
@@ -88,8 +88,8 @@
   },
   {
    "name": "Guardiandevil34",
-   "gp": 13728591,
-   "gp_char": 9036098,
+   "gp": 13731871,
+   "gp_char": 9039378,
    "gp_ship": 4692493
   },
   {
@@ -106,9 +106,9 @@
   },
   {
    "name": "hellothere",
-   "gp": 10885210,
+   "gp": 10888560,
    "gp_char": 6609499,
-   "gp_ship": 4275711
+   "gp_ship": 4279061
   },
   {
    "name": "Hoptownlaw",
@@ -118,9 +118,9 @@
   },
   {
    "name": "Hoyle2000",
-   "gp": 11709634,
-   "gp_char": 7593510,
-   "gp_ship": 4116124
+   "gp": 11711134,
+   "gp_char": 7594065,
+   "gp_ship": 4117069
   },
   {
    "name": "ilmar",
@@ -160,8 +160,8 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12617206,
-   "gp_char": 8264249,
+   "gp": 12619612,
+   "gp_char": 8266655,
    "gp_ship": 4352957
   },
   {
@@ -172,9 +172,9 @@
   },
   {
    "name": "Moe Lester",
-   "gp": 8066604,
-   "gp_char": 5471985,
-   "gp_ship": 2594619
+   "gp": 8089596,
+   "gp_char": 5493133,
+   "gp_ship": 2596463
   },
   {
    "name": "MYTHOSAUR",
@@ -184,8 +184,8 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9367356,
-   "gp_char": 5910204,
+   "gp": 9377117,
+   "gp_char": 5919965,
    "gp_ship": 3457152
   },
   {
@@ -202,9 +202,9 @@
   },
   {
    "name": "Riah",
-   "gp": 10961121,
-   "gp_char": 7141170,
-   "gp_ship": 3819951
+   "gp": 10979623,
+   "gp_char": 7146863,
+   "gp_ship": 3832760
   },
   {
    "name": "Ryanthos",
@@ -238,8 +238,8 @@
   },
   {
    "name": "Toyotathon Enthusiast",
-   "gp": 7501567,
-   "gp_char": 5064755,
+   "gp": 7506541,
+   "gp_char": 5069729,
    "gp_ship": 2436812
   },
   {
@@ -292,8 +292,8 @@
   },
   {
    "name": "Yan elriad",
-   "gp": 13095067,
-   "gp_char": 8393312,
+   "gp": 13096585,
+   "gp_char": 8394830,
    "gp_ship": 4701755
   }
  ]
