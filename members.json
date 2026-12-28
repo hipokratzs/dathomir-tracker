@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T08:35:10Z",
+ "updated": "2026-12-28T19:26:27Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
    "name": "50uLh4ck3r",
-   "gp": 11904262,
-   "gp_char": 7719102,
-   "gp_ship": 4185160
+   "gp": 11904518,
+   "gp_char": 7719329,
+   "gp_ship": 4185189
   },
   {
    "name": "Allnightgamer",
@@ -28,9 +28,9 @@
   },
   {
    "name": "Bertz",
-   "gp": 13652939,
-   "gp_char": 9115044,
-   "gp_ship": 4537895
+   "gp": 13702180,
+   "gp_char": 9164136,
+   "gp_ship": 4538044
   },
   {
    "name": "Canchuck",
@@ -142,8 +142,8 @@
   },
   {
    "name": "Jodo Kast",
-   "gp": 13607640,
-   "gp_char": 8879268,
+   "gp": 13611873,
+   "gp_char": 8883501,
    "gp_ship": 4728372
   },
   {
@@ -160,20 +160,20 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12619612,
-   "gp_char": 8266655,
-   "gp_ship": 4352957
+   "gp": 12634704,
+   "gp_char": 8274393,
+   "gp_ship": 4360311
   },
   {
    "name": "Medjo Juhin",
-   "gp": 15194555,
-   "gp_char": 10097580,
+   "gp": 15194668,
+   "gp_char": 10097693,
    "gp_ship": 5096975
   },
   {
    "name": "Moe Lester",
-   "gp": 8089596,
-   "gp_char": 5493133,
+   "gp": 8093586,
+   "gp_char": 5497123,
    "gp_ship": 2596463
   },
   {
@@ -184,14 +184,14 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9377117,
+   "gp": 9377327,
    "gp_char": 5919965,
-   "gp_ship": 3457152
+   "gp_ship": 3457362
   },
   {
    "name": "NoleySmokes",
-   "gp": 11972290,
-   "gp_char": 7847264,
+   "gp": 11977151,
+   "gp_char": 7852125,
    "gp_ship": 4125026
   },
   {
@@ -214,20 +214,20 @@
   },
   {
    "name": "Sabum",
-   "gp": 13408384,
-   "gp_char": 8804382,
+   "gp": 13408406,
+   "gp_char": 8804404,
    "gp_ship": 4604002
   },
   {
    "name": "Starkiller117",
-   "gp": 13848854,
-   "gp_char": 9033136,
+   "gp": 13851434,
+   "gp_char": 9035716,
    "gp_ship": 4815718
   },
   {
    "name": "Swyth",
-   "gp": 14500308,
-   "gp_char": 9617903,
+   "gp": 14506130,
+   "gp_char": 9623725,
    "gp_ship": 4882405
   },
   {
@@ -274,14 +274,14 @@
   },
   {
    "name": "warden2025",
-   "gp": 9255882,
-   "gp_char": 5854655,
+   "gp": 9258141,
+   "gp_char": 5856914,
    "gp_ship": 3401227
   },
   {
    "name": "Wckdaze",
-   "gp": 13738019,
-   "gp_char": 8915697,
+   "gp": 13740820,
+   "gp_char": 8918498,
    "gp_ship": 4822322
   },
   {
@@ -292,9 +292,9 @@
   },
   {
    "name": "Yan elriad",
-   "gp": 13096585,
-   "gp_char": 8394830,
-   "gp_ship": 4701755
+   "gp": 13099002,
+   "gp_char": 8396782,
+   "gp_ship": 4702220
   }
  ]
 }
