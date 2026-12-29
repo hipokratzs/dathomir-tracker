@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:00:18Z",
+ "updated": "2026-12-29T17:47:51Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -22,8 +22,8 @@
   },
   {
    "name": "Bem",
-   "gp": 14278234,
-   "gp_char": 9386277,
+   "gp": 14278390,
+   "gp_char": 9386433,
    "gp_ship": 4891957
   },
   {
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13697714,
-   "gp_char": 8878488,
+   "gp": 13699047,
+   "gp_char": 8879821,
    "gp_ship": 4819226
   },
   {
@@ -76,9 +76,9 @@
   },
   {
    "name": "FeRRiZ",
-   "gp": 9988350,
-   "gp_char": 6425802,
-   "gp_ship": 3562548
+   "gp": 10005499,
+   "gp_char": 6434911,
+   "gp_ship": 3570588
   },
   {
    "name": "Grey Jedi29",
@@ -112,8 +112,8 @@
   },
   {
    "name": "Hoptownlaw",
-   "gp": 9527837,
-   "gp_char": 5869327,
+   "gp": 9534504,
+   "gp_char": 5875994,
    "gp_ship": 3658510
   },
   {
@@ -154,8 +154,8 @@
   },
   {
    "name": "Lazrin Novai",
-   "gp": 12606577,
-   "gp_char": 7804434,
+   "gp": 12606601,
+   "gp_char": 7804458,
    "gp_ship": 4802143
   },
   {
@@ -184,8 +184,8 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9377327,
-   "gp_char": 5919965,
+   "gp": 9377393,
+   "gp_char": 5920031,
    "gp_ship": 3457362
   },
   {
@@ -214,9 +214,9 @@
   },
   {
    "name": "Sabum",
-   "gp": 13415373,
-   "gp_char": 8811371,
-   "gp_ship": 4604002
+   "gp": 13422596,
+   "gp_char": 8812358,
+   "gp_ship": 4610238
   },
   {
    "name": "Starkiller117",
