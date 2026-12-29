@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-29T22:57:40Z",
+  "changes": [
+   {
+    "unit": "CHEWBACCALEGENDARY",
+    "player": "NewLothropLegends",
+    "from": null,
+    "to": 6
+   }
+  ]
+ },
+ {
   "time": "2026-12-29T17:47:51Z",
   "changes": [
    {
