@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:57:40Z",
+ "updated": "2026-12-30T03:14:11Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13702007,
-   "gp_char": 8882781,
+   "gp": 13705422,
+   "gp_char": 8886196,
    "gp_ship": 4819226
   },
   {
@@ -160,9 +160,9 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12647698,
-   "gp_char": 8287387,
-   "gp_ship": 4360311
+   "gp": 12653826,
+   "gp_char": 8288921,
+   "gp_ship": 4364905
   },
   {
    "name": "Medjo Juhin",
@@ -184,9 +184,9 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9395176,
-   "gp_char": 5935765,
-   "gp_ship": 3459411
+   "gp": 9417596,
+   "gp_char": 5947573,
+   "gp_ship": 3470023
   },
   {
    "name": "NoleySmokes",
@@ -214,8 +214,8 @@
   },
   {
    "name": "Sabum",
-   "gp": 13422596,
-   "gp_char": 8812358,
+   "gp": 13429784,
+   "gp_char": 8819546,
    "gp_ship": 4610238
   },
   {
@@ -244,8 +244,8 @@
   },
   {
    "name": "Trash Panda",
-   "gp": 13052280,
-   "gp_char": 8480692,
+   "gp": 13052787,
+   "gp_char": 8481199,
    "gp_ship": 4571588
   },
   {
@@ -274,9 +274,9 @@
   },
   {
    "name": "warden2025",
-   "gp": 9271709,
-   "gp_char": 5870482,
-   "gp_ship": 3401227
+   "gp": 9280918,
+   "gp_char": 5880197,
+   "gp_ship": 3400721
   },
   {
    "name": "Wckdaze",
