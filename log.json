@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-30T18:12:17Z",
+  "changes": [
+   {
+    "unit": "GENERALKENOBI",
+    "player": "ilmar",
+    "from": null,
+    "to": 7
+   },
+   {
+    "unit": "LORDVADER",
+    "player": "hamuta",
+    "from": 7,
+    "to": 8
+   }
+  ]
+ },
+ {
   "time": "2026-12-30T10:46:23Z",
   "changes": [
    {
