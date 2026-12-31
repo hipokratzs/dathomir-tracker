@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T23:37:06Z",
+ "updated": "2026-12-31T03:53:38Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
    "name": "50uLh4ck3r",
-   "gp": 11918424,
-   "gp_char": 7727075,
+   "gp": 11918622,
+   "gp_char": 7727273,
    "gp_ship": 4191349
   },
   {
@@ -46,8 +46,8 @@
   },
   {
    "name": "CymStar",
-   "gp": 13984421,
-   "gp_char": 9165554,
+   "gp": 13988521,
+   "gp_char": 9169654,
    "gp_ship": 4818867
   },
   {
@@ -70,27 +70,27 @@
   },
   {
    "name": "Fama",
-   "gp": 11315072,
-   "gp_char": 6922937,
+   "gp": 11315567,
+   "gp_char": 6923432,
    "gp_ship": 4392135
   },
   {
    "name": "FeRRiZ",
-   "gp": 10010676,
-   "gp_char": 6440088,
-   "gp_ship": 3570588
+   "gp": 10030281,
+   "gp_char": 6458289,
+   "gp_ship": 3571992
   },
   {
    "name": "Grey Jedi29",
-   "gp": 14011791,
-   "gp_char": 8889223,
+   "gp": 14016613,
+   "gp_char": 8894045,
    "gp_ship": 5122568
   },
   {
    "name": "Guardiandevil34",
-   "gp": 13748733,
-   "gp_char": 9051397,
-   "gp_ship": 4697336
+   "gp": 13562414,
+   "gp_char": 8934348,
+   "gp_ship": 4628066
   },
   {
    "name": "hamuta",
@@ -160,9 +160,9 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12653826,
-   "gp_char": 8288921,
-   "gp_ship": 4364905
+   "gp": 12654091,
+   "gp_char": 8289007,
+   "gp_ship": 4365084
   },
   {
    "name": "Medjo Juhin",
@@ -172,9 +172,9 @@
   },
   {
    "name": "Moe Lester",
-   "gp": 8117187,
+   "gp": 8122263,
    "gp_char": 5520724,
-   "gp_ship": 2596463
+   "gp_ship": 2601539
   },
   {
    "name": "MYTHOSAUR",
@@ -184,9 +184,9 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9417596,
-   "gp_char": 5947573,
-   "gp_ship": 3470023
+   "gp": 9436475,
+   "gp_char": 5950511,
+   "gp_ship": 3485964
   },
   {
    "name": "NoleySmokes",
