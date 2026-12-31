@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:53:38Z",
+ "updated": "2026-12-31T11:46:19Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13707105,
-   "gp_char": 8887879,
+   "gp": 13708884,
+   "gp_char": 8889658,
    "gp_ship": 4819226
   },
   {
@@ -52,9 +52,9 @@
   },
   {
    "name": "DarthIsaB",
-   "gp": 13087028,
-   "gp_char": 8433446,
-   "gp_ship": 4653582
+   "gp": 13097899,
+   "gp_char": 8439245,
+   "gp_ship": 4658654
   },
   {
    "name": "Darthsketti",
@@ -64,8 +64,8 @@
   },
   {
    "name": "Elias Lund",
-   "gp": 9651004,
-   "gp_char": 6198532,
+   "gp": 9652902,
+   "gp_char": 6200430,
    "gp_ship": 3452472
   },
   {
@@ -82,15 +82,15 @@
   },
   {
    "name": "Grey Jedi29",
-   "gp": 14016613,
-   "gp_char": 8894045,
+   "gp": 14016823,
+   "gp_char": 8894255,
    "gp_ship": 5122568
   },
   {
    "name": "Guardiandevil34",
-   "gp": 13562414,
-   "gp_char": 8934348,
-   "gp_ship": 4628066
+   "gp": 13742155,
+   "gp_char": 9052756,
+   "gp_ship": 4689399
   },
   {
    "name": "hamuta",
@@ -106,8 +106,8 @@
   },
   {
    "name": "hellothere",
-   "gp": 10901470,
-   "gp_char": 6615181,
+   "gp": 10920195,
+   "gp_char": 6633906,
    "gp_ship": 4286289
   },
   {
@@ -172,9 +172,9 @@
   },
   {
    "name": "Moe Lester",
-   "gp": 8122263,
-   "gp_char": 5520724,
-   "gp_ship": 2601539
+   "gp": 8131429,
+   "gp_char": 5521453,
+   "gp_ship": 2609976
   },
   {
    "name": "MYTHOSAUR",
@@ -184,8 +184,8 @@
   },
   {
    "name": "NewLothropLegends",
-   "gp": 9436475,
-   "gp_char": 5950511,
+   "gp": 9436607,
+   "gp_char": 5950643,
    "gp_ship": 3485964
   },
   {
@@ -202,14 +202,14 @@
   },
   {
    "name": "Riah",
-   "gp": 10987187,
-   "gp_char": 7154427,
+   "gp": 10990126,
+   "gp_char": 7157366,
    "gp_ship": 3832760
   },
   {
    "name": "Ryanthos",
-   "gp": 11758408,
-   "gp_char": 7758606,
+   "gp": 11761801,
+   "gp_char": 7761999,
    "gp_ship": 3999802
   },
   {
@@ -238,9 +238,9 @@
   },
   {
    "name": "Toyotathon Enthusiast",
-   "gp": 7535865,
-   "gp_char": 5095196,
-   "gp_ship": 2440669
+   "gp": 7547138,
+   "gp_char": 5103904,
+   "gp_ship": 2443234
   },
   {
    "name": "Trash Panda",
@@ -268,9 +268,9 @@
   },
   {
    "name": "Viktorion",
-   "gp": 12240492,
-   "gp_char": 7704130,
-   "gp_ship": 4536362
+   "gp": 12246378,
+   "gp_char": 7707711,
+   "gp_ship": 4538667
   },
   {
    "name": "warden2025",
@@ -280,8 +280,8 @@
   },
   {
    "name": "Wckdaze",
-   "gp": 13749211,
-   "gp_char": 8921766,
+   "gp": 13760312,
+   "gp_char": 8932867,
    "gp_ship": 4827445
   },
   {
