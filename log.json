@@ -1,5 +1,17 @@
 [
  {
+  "time": "2026-12-31T19:16:31Z",
+  "changes": [
+   {
+    "unit": "CAPITALPROFUNDITY",
+    "player": "Wckdaze",
+    "from": null,
+    "to": 6,
+    "kind": "stars"
+   }
+  ]
+ },
+ {
   "time": "2026-12-30T23:37:06Z",
   "changes": [
    {
