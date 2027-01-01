@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:16:31Z",
+ "updated": "2027-01-01T00:51:27Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -28,8 +28,8 @@
   },
   {
    "name": "Bertz",
-   "gp": 13706809,
-   "gp_char": 9167786,
+   "gp": 13709317,
+   "gp_char": 9170294,
    "gp_ship": 4539023
   },
   {
@@ -76,9 +76,9 @@
   },
   {
    "name": "FeRRiZ",
-   "gp": 10030281,
-   "gp_char": 6458289,
-   "gp_ship": 3571992
+   "gp": 10102643,
+   "gp_char": 6484203,
+   "gp_ship": 3618440
   },
   {
    "name": "Grey Jedi29",
@@ -154,8 +154,8 @@
   },
   {
    "name": "Lazrin Novai",
-   "gp": 12606601,
-   "gp_char": 7804458,
+   "gp": 12606667,
+   "gp_char": 7804524,
    "gp_ship": 4802143
   },
   {
@@ -166,15 +166,15 @@
   },
   {
    "name": "Medjo Juhin",
-   "gp": 15195154,
-   "gp_char": 10097902,
+   "gp": 15199369,
+   "gp_char": 10102117,
    "gp_ship": 5097252
   },
   {
    "name": "Moe Lester",
-   "gp": 8133155,
-   "gp_char": 5523179,
-   "gp_ship": 2609976
+   "gp": 8135652,
+   "gp_char": 5523754,
+   "gp_ship": 2611898
   },
   {
    "name": "MYTHOSAUR",
@@ -214,14 +214,14 @@
   },
   {
    "name": "Sabum",
-   "gp": 13429784,
-   "gp_char": 8819546,
+   "gp": 13430122,
+   "gp_char": 8819884,
    "gp_ship": 4610238
   },
   {
    "name": "Starkiller117",
-   "gp": 13867863,
-   "gp_char": 9045649,
+   "gp": 13869003,
+   "gp_char": 9046789,
    "gp_ship": 4822214
   },
   {
@@ -238,27 +238,27 @@
   },
   {
    "name": "Toyotathon Enthusiast",
-   "gp": 7563194,
-   "gp_char": 5119960,
+   "gp": 7583708,
+   "gp_char": 5140474,
    "gp_ship": 2443234
   },
   {
    "name": "Trash Panda",
-   "gp": 13052787,
-   "gp_char": 8481199,
+   "gp": 13054947,
+   "gp_char": 8483359,
    "gp_ship": 4571588
   },
   {
    "name": "trod75",
-   "gp": 13456421,
-   "gp_char": 8864220,
-   "gp_ship": 4592201
+   "gp": 13474017,
+   "gp_char": 8875668,
+   "gp_ship": 4598349
   },
   {
    "name": "UncleSpike823",
-   "gp": 14838904,
-   "gp_char": 9826206,
-   "gp_ship": 5012698
+   "gp": 14845336,
+   "gp_char": 9826602,
+   "gp_ship": 5018734
   },
   {
    "name": "Veskasa Stargazer",
@@ -286,8 +286,8 @@
   },
   {
    "name": "Xara",
-   "gp": 10430455,
-   "gp_char": 6668707,
+   "gp": 10432450,
+   "gp_char": 6670702,
    "gp_ship": 3761748
   },
   {

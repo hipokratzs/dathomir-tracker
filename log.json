@@ -1,5 +1,17 @@
 [
  {
+  "time": "2027-01-01T00:51:27Z",
+  "changes": [
+   {
+    "unit": "YWINGREBEL",
+    "player": "Moe Lester",
+    "from": null,
+    "to": 6,
+    "kind": "stars"
+   }
+  ]
+ },
+ {
   "time": "2026-12-31T19:16:31Z",
   "changes": [
    {
