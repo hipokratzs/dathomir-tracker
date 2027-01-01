@@ -1,5 +1,16 @@
 [
  {
+  "time": "2027-01-01T22:16:48Z",
+  "changes": [
+   {
+    "unit": "R2D2_LEGENDARY",
+    "player": "NewLothropLegends",
+    "from": null,
+    "to": 7
+   }
+  ]
+ },
+ {
   "time": "2027-01-01T16:14:53Z",
   "changes": [
    {
