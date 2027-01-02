@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:48:09Z",
+ "updated": "2027-01-02T09:46:56Z",
  "source": "jogo (swgoh-comlink)",
  "members": [
   {
@@ -10,8 +10,8 @@
   },
   {
    "name": "Allnightgamer",
-   "gp": 10750829,
-   "gp_char": 6958567,
+   "gp": 10750845,
+   "gp_char": 6958583,
    "gp_ship": 3792262
   },
   {
@@ -22,9 +22,9 @@
   },
   {
    "name": "Bem",
-   "gp": 14286665,
-   "gp_char": 9394708,
-   "gp_ship": 4891957
+   "gp": 14306682,
+   "gp_char": 9401918,
+   "gp_ship": 4904764
   },
   {
    "name": "Bertz",
@@ -40,8 +40,8 @@
   },
   {
    "name": "Casper Darkmage",
-   "gp": 13722754,
-   "gp_char": 8899579,
+   "gp": 13724931,
+   "gp_char": 8901756,
    "gp_ship": 4823175
   },
   {
@@ -64,8 +64,8 @@
   },
   {
    "name": "Elias Lund",
-   "gp": 9654897,
-   "gp_char": 6202425,
+   "gp": 9672912,
+   "gp_char": 6220440,
    "gp_ship": 3452472
   },
   {
@@ -100,8 +100,8 @@
   },
   {
    "name": "HaterOfSand",
-   "gp": 5111100,
-   "gp_char": 3543796,
+   "gp": 5141401,
+   "gp_char": 3574097,
    "gp_ship": 1567304
   },
   {
@@ -160,9 +160,9 @@
   },
   {
    "name": "Lel En Co",
-   "gp": 12654355,
-   "gp_char": 8289131,
-   "gp_ship": 4365224
+   "gp": 12655563,
+   "gp_char": 8290238,
+   "gp_ship": 4365325
   },
   {
    "name": "Medjo Juhin",
@@ -196,8 +196,8 @@
   },
   {
    "name": "Protews",
-   "gp": 5929013,
-   "gp_char": 4083460,
+   "gp": 5931008,
+   "gp_char": 4085455,
    "gp_ship": 1845553
   },
   {
@@ -238,9 +238,9 @@
   },
   {
    "name": "Toyotathon Enthusiast",
-   "gp": 7605203,
-   "gp_char": 5161969,
-   "gp_ship": 2443234
+   "gp": 7605928,
+   "gp_char": 5162483,
+   "gp_ship": 2443445
   },
   {
    "name": "Trash Panda",
@@ -292,8 +292,8 @@
   },
   {
    "name": "Yan elriad",
-   "gp": 13124406,
-   "gp_char": 8415226,
+   "gp": 13129380,
+   "gp_char": 8420200,
    "gp_ship": 4709180
   }
  ]
